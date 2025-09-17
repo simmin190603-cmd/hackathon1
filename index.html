@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advanced HTML Learning Center - Comprehensive guide to HTML5 features">
+    <meta name="keywords" content="HTML5, learning, tutorial, semantic elements, forms, multimedia">
+    <meta name="author" content="HTML Learning Center">
+    <title>Advanced HTML Learning Center</title>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>🚀 Advanced HTML Learning Center</h1>
+        <p><strong>Master HTML5 with comprehensive examples and explanations</strong></p>
+        <p><em>Inspired by GeeksforGeeks and W3Schools</em></p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <h2>📋 Navigation Menu</h2>
+        <ul>
+            <li><a href="#home">🏠 Home</a></li>
+            <li><a href="#semantic">🏗️ Semantic Elements</a></li>
+            <li><a href="#multimedia">🎵 Multimedia</a></li>
+            <li><a href="#forms">📝 Forms & Input Types</a></li>
+            <li><a href="#canvas">🎨 Canvas & Graphics</a></li>
+            <li><a href="#apis">⚡ Advanced APIs</a></li>
+            <li><a href="#tables">📊 Tables & Data</a></li>
+            <li><a href="#interactive">🔧 Interactive Elements</a></li>
+        </ul>
+        <hr>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home">
+            <h2>🏠 Welcome to Advanced HTML Learning Center</h2>
+            <p>This comprehensive learning center covers advanced HTML5 features with practical examples and detailed explanations. Each section includes working code samples that you can copy and test.</p>
+            
+            <h3>📚 Table of Contents</h3>
+            <ol>
+                <li><a href="#semantic"><strong>Semantic Elements</strong></a> - Learn HTML5 semantic structure</li>
+                <li><a href="#multimedia"><strong>Multimedia</strong></a> - Audio, video, and media elements</li>
+                <li><a href="#forms"><strong>Forms & Input Types</strong></a> - Modern form controls and validation</li>
+                <li><a href="#canvas"><strong>Canvas & Graphics</strong></a> - Drawing and graphics elements</li>
+                <li><a href="#apis"><strong>Advanced APIs</strong></a> - HTML5 APIs and modern features</li>
+                <li><a href="#tables"><strong>Tables & Data</strong></a> - Advanced table structures and data elements</li>
+                <li><a href="#interactive"><strong>Interactive Elements</strong></a> - User interaction and accessibility</li>
+            </ol>
+
+            <h3>🎯 What You'll Learn</h3>
+            <ul>
+                <li>HTML5 semantic elements for better structure</li>
+                <li>Modern multimedia integration</li>
+                <li>Advanced form controls and validation</li>
+                <li>Canvas and SVG graphics</li>
+                <li>HTML5 APIs and data attributes</li>
+                <li>Interactive and accessible elements</li>
+            </ul>
+            <hr>
+        </section>
+
+        <!-- Semantic Elements Section -->
+        <section id="semantic">
+            <h2>🏗️ HTML5 Semantic Elements</h2>
+            <p><a href="#home">← Back to Home</a></p>
+            
+            <h3>What are Semantic Elements?</h3>
+            <p>Semantic elements clearly describe their meaning to both the browser and the developer. They provide structure and meaning to web content.</p>
+
+            <h3>📋 Complete List of Semantic Elements</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                        <th>Usage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>&lt;header&gt;</td>
+                        <td>Defines a header for a document or section</td>
+                        <td>Page header, article header</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;nav&gt;</td>
+                        <td>Defines navigation links</td>
+                        <td>Menu, breadcrumbs</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;main&gt;</td>
+                        <td>Specifies the main content of a document</td>
+                        <td>Primary content area</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;section&gt;</td>
+                        <td>Defines sections in a document</td>
+                        <td>Content sections, chapters</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;article&gt;</td>
+                        <td>Defines independent, self-contained content</td>
+                        <td>Blog posts, news articles</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;aside&gt;</td>
+                        <td>Defines content aside from the page content</td>
+                        <td>Sidebar, related links</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;footer&gt;</td>
+                        <td>Defines a footer for a document or section</td>
+                        <td>Page footer, article footer</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>🔧 Example: Complete Semantic Structure</h3>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Semantic Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Website Title&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+        &lt;section id="home"&gt;
+            &lt;h2&gt;Welcome Section&lt;/h2&gt;
+            &lt;article&gt;
+                &lt;h3&gt;Article Title&lt;/h3&gt;
+                &lt;p&gt;Article content goes here...&lt;/p&gt;
+                &lt;footer&gt;
+                    &lt;p&gt;Published on &lt;time datetime="2025-09-16"&gt;September 16, 2025&lt;/time&gt;&lt;/p&gt;
+                &lt;/footer&gt;
+            &lt;/article&gt;
+        &lt;/section&gt;
+
+        &lt;aside&gt;
+            &lt;h3&gt;Related Links&lt;/h3&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Related Article 1&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Related Article 2&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/aside&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2025 Website Name. All rights reserved.&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+            <h3>✅ Working Example Below:</h3>
+            <div>
+                <header>
+                    <h4>Sample Website Header</h4>
+                    <nav>
+                        <p><strong>Navigation:</strong> <a href="#home">Home</a> | <a href="#about">About</a> | <a href="#contact">Contact</a></p>
+                    </nav>
+                </header>
+                
+                <article>
+                    <h4>Sample Article</h4>
+                    <p>This is a sample article demonstrating semantic HTML structure. Articles are independent and self-contained.</p>
+                    <footer>
+                        <p><small>Published on <time datetime="2025-09-16">September 16, 2025</time></small></p>
+                    </footer>
+                </article>
+                
+                <aside>
+                    <h5>Related Information</h5>
+                    <p><em>This sidebar contains related content that complements the main article.</em></p>
+                </aside>
+            </div>
+            <hr>
+        </section>
+
+        <!-- Multimedia Section -->
+        <section id="multimedia">
+            <h2>🎵 HTML5 Multimedia</h2>
+            <p><a href="#home">← Back to Home</a></p>
+            
+            <h3>Audio Elements</h3>
+            <p>The &lt;audio&gt; element allows you to embed audio content in your web pages.</p>
+            
+            <h4>🔧 Basic Audio Example</h4>
+            <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    &lt;source src="audio.ogg" type="audio/ogg"&gt;
+    Your browser does not support the audio element.
+&lt;/audio&gt;</code></pre>
+
+            <h4>🔧 Audio with All Attributes</h4>
+            <pre><code>&lt;audio controls autoplay loop muted preload="auto"&gt;
+    &lt;source src="background-music.mp3" type="audio/mpeg"&gt;
+    &lt;source src="background-music.wav" type="audio/wav"&gt;
+    &lt;p&gt;Your browser doesn't support HTML audio.&lt;/p&gt;
+&lt;/audio&gt;</code></pre>
+
+            <h3>Video Elements</h3>
+            <p>The &lt;video&gt; element allows you to embed video content with full control.</p>
+            
+            <h4>🔧 Basic Video Example</h4>
+            <pre><code>&lt;video width="320" height="240" controls&gt;
+    &lt;source src="movie.mp4" type="video/mp4"&gt;
+    &lt;source src="movie.ogg" type="video/ogg"&gt;
+    Your browser does not support the video tag.
+&lt;/video&gt;</code></pre>
+
+            <h4>🔧 Advanced Video with Poster</h4>
+            <pre><code>&lt;video width="640" height="360" controls poster="thumbnail.jpg" preload="metadata"&gt;
+    &lt;source src="sample-video.mp4" type="video/mp4"&gt;
+    &lt;source src="sample-video.webm" type="video/webm"&gt;
+    &lt;track kind="subtitles" src="subtitles-en.vtt" srclang="en" label="English"&gt;
+    &lt;track kind="subtitles" src="subtitles-es.vtt" srclang="es" label="Spanish"&gt;
+    &lt;p&gt;Your browser doesn't support HTML video.&lt;/p&gt;
+&lt;/video&gt;</code></pre>
+
+            <h3>📊 Supported Media Formats</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Format</th>
+                        <th>Type</th>
+                        <th>MIME Type</th>
+                        <th>Browser Support</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>MP4</td>
+                        <td>Video</td>
+                        <td>video/mp4</td>
+                        <td>Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>WebM</td>
+                        <td>Video</td>
+                        <td>video/webm</td>
+                        <td>Good</td>
+                    </tr>
+                    <tr>
+                        <td>MP3</td>
+                        <td>Audio</td>
+                        <td>audio/mpeg</td>
+                        <td>Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>WAV</td>
+                        <td>Audio</td>
+                        <td>audio/wav</td>
+                        <td>Good</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>🎬 Multimedia Best Practices</h3>
+            <ul>
+                <li><strong>Always provide multiple sources</strong> for better browser compatibility</li>
+                <li><strong>Include fallback content</strong> for unsupported browsers</li>
+                <li><strong>Use appropriate preload settings</strong> (none, metadata, auto)</li>
+                <li><strong>Add poster images</strong> for videos to improve loading experience</li>
+                <li><strong>Include subtitles and captions</strong> for accessibility</li>
+                <li><strong>Optimize file sizes</strong> for web delivery</li>
+            </ul>
+            <hr>
+        </section>
+
+        <!-- Forms Section -->
+        <section id="forms">
+            <h2>📝 HTML5 Forms & Input Types</h2>
+            <p><a href="#home">← Back to Home</a></p>
+            
+            <h3>🆕 New HTML5 Input Types</h3>
+            <p>HTML5 introduced many new input types with built-in validation and better user experience.</p>
+
+            <h4>📧 Email Input</h4>
+            <pre><code>&lt;label for="email"&gt;Email Address:&lt;/label&gt;
+&lt;input type="email" id="email" name="email" required placeholder="Enter your email"&gt;</code></pre>
+            <p><strong>Try it:</strong></p>
+            <form>
+                <label for="email-demo">Email Address:</label><br>
+                <input type="email" id="email-demo" name="email" required placeholder="Enter your email">
+            </form>
+
+            <h4>🔢 Number Input</h4>
+            <pre><code>&lt;label for="age"&gt;Age:&lt;/label&gt;
+&lt;input type="number" id="age" name="age" min="1" max="120" step="1"&gt;</code></pre>
+            <p><strong>Try it:</strong></p>
+            <form>
+                <label for="age-demo">Age:</label><br>
+                <input type="number" id="age-demo" name="age" min="1" max="120" step="1">
+            </form>
+
+            <h4>🎚️ Range Input</h4>
+            <pre><code>&lt;label for="volume"&gt;Volume:&lt;/label&gt;
+&lt;input type="range" id="volume" name="volume" min="0" max="100" value="50"&gt;</code></pre>
+            <p><strong>Try it:</strong></p>
+            <form>
+                <label for="volume-demo">Volume:</label><br>
+                <input type="range" id="volume-demo" name="volume" min="0" max="100" value="50">
+            </form>
+
+            <h4>🎨 Color Input</h4>
+            <pre><code>&lt;label for="color"&gt;Choose a color:&lt;/label&gt;
+&lt;input type="color" id="color" name="color" value="#ff0000"&gt;</code></pre>
+            <p><strong>Try it:</strong></p>
+            <form>
+                <label for="color-demo">Choose a color:</label><br>
+                <input type="color" id="color-demo" name="color" value="#ff0000">
+            </form>
+
+            <h4>📅 Date and Time Inputs</h4>
+            <pre><code>&lt;!-- Date picker --&gt;
+&lt;label for="birthday"&gt;Birthday:&lt;/label&gt;
+&lt;input type="date" id="birthday" name="birthday"&gt;
+
+&lt;!-- Time picker --&gt;
+&lt;label for="meeting-time"&gt;Meeting time:&lt;/label&gt;
+&lt;input type="time" id="meeting-time" name="meeting-time"&gt;
+
+&lt;!-- Local datetime --&gt;
+&lt;label for="appointment"&gt;Appointment:&lt;/label&gt;
+&lt;input type="datetime-local" id="appointment" name="appointment"&gt;</code></pre>
+            <p><strong>Try them:</strong></p>
+            <form>
+                <label for="birthday-demo">Birthday:</label><br>
+                <input type="date" id="birthday-demo" name="birthday"><br><br>
+                
+                <label for="meeting-time-demo">Meeting time:</label><br>
+                <input type="time" id="meeting-time-demo" name="meeting-time"><br><br>
+                
+                <label for="appointment-demo">Appointment:</label><br>
+                <input type="datetime-local" id="appointment-demo" name="appointment">
+            </form>
+
+            <h3>🛡️ Form Validation Attributes</h3>
+            <h4>Complete Form Example with Validation</h4>
+            <pre><code>&lt;form action="/submit" method="post" novalidate&gt;
+    &lt;fieldset&gt;
+        &lt;legend&gt;Personal Information&lt;/legend&gt;
+        
+        &lt;label for="name"&gt;Full Name:&lt;/label&gt;
+        &lt;input type="text" id="name" name="name" required minlength="2" maxlength="50"&gt;
+        
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" required&gt;
+        
+        &lt;label for="phone"&gt;Phone:&lt;/label&gt;
+        &lt;input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"&gt;
+        
+        &lt;label for="website"&gt;Website:&lt;/label&gt;
+        &lt;input type="url" id="website" name="website"&gt;
+    &lt;/fieldset&gt;
+    
+    &lt;fieldset&gt;
+        &lt;legend&gt;Preferences&lt;/legend&gt;
+        
+        &lt;label for="country"&gt;Country:&lt;/label&gt;
+        &lt;input list="countries" id="country" name="country"&gt;
+        &lt;datalist id="countries"&gt;
+            &lt;option value="United States"&gt;
+            &lt;option value="United Kingdom"&gt;
+            &lt;option value="Canada"&gt;
+            &lt;option value="Australia"&gt;
+        &lt;/datalist&gt;
+        
+        &lt;label&gt;
+            &lt;input type="checkbox" name="newsletter" value="yes"&gt;
+            Subscribe to newsletter
+        &lt;/label&gt;
+        
+        &lt;label&gt;
+            &lt;input type="radio" name="contact-method" value="email" checked&gt;
+            Email
+        &lt;/label&gt;
+        &lt;label&gt;
+            &lt;input type="radio" name="contact-method" value="phone"&gt;
+            Phone
+        &lt;/label&gt;
+    &lt;/fieldset&gt;
+    
+    &lt;input type="submit" value="Submit Form"&gt;
+    &lt;input type="reset" value="Reset Form"&gt;
+&lt;/form&gt;</code></pre>
+
+            <h4>✅ Working Form Example:</h4>
+            <form>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    
+                    <label for="name-demo">Full Name:</label><br>
+                    <input type="text" id="name-demo" name="name" required minlength="2" maxlength="50"><br><br>
+                    
+                    <label for="email-form-demo">Email:</label><br>
+                    <input type="email" id="email-form-demo" name="email" required><br><br>
+                    
+                    <label for="phone-demo">Phone (XXX-XXX-XXXX):</label><br>
+                    <input type="tel" id="phone-demo" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br><br>
+                    
+                    <label for="website-demo">Website:</label><br>
+                    <input type="url" id="website-demo" name="website"><br><br>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Preferences</legend>
+                    
+                    <label for="country-demo">Country:</label><br>
+                    <input list="countries-demo" id="country-demo" name="country">
+                    <datalist id="countries-demo">
+                        <option value="United States">
+                        <option value="United Kingdom">
+                        <option value="Canada">
+                        <option value="Australia">
+                    </datalist><br><br>
+                    
+                    <label>
+                        <input type="checkbox" name="newsletter" value="yes">
+                        Subscribe to newsletter
+                    </label><br><br>
+                    
+                    <strong>Preferred contact method:</strong><br>
+                    <label>
+                        <input type="radio" name="contact-method" value="email" checked>
+                        Email
+                    </label><br>
+                    <label>
+                        <input type="radio" name="contact-method" value="phone">
+                        Phone
+                    </label><br><br>
+                </fieldset>
+                
+                <input type="submit" value="Submit Form">
+                <input type="reset" value="Reset Form">
+            </form>
+            <hr>
+        </section>
+
+        <!-- Canvas Section -->
+        <section id="canvas">
+            <h2>🎨 Canvas & Graphics</h2>
+            <p><a href="#home">← Back to Home</a></p>
+            
+            <h3>Canvas Element</h3>
+            <p>The &lt;canvas&gt; element provides a drawing surface for graphics via JavaScript.</p>
+            
+            <h4>🔧 Basic Canvas Setup</h4>
+            <pre><code>&lt;canvas id="myCanvas" width="400" height="200"&gt;
+    Your browser does not support the canvas element.
+&lt;/canvas&gt;
+
+&lt;script&gt;
+var canvas = document.getElementById('myCanvas');
+var ctx = canvas.getContext('2d');
+
+// Draw a rectangle
+ctx.fillStyle = 'blue';
+ctx.fillRect(10, 10, 150, 100);
+
+// Draw a circle
+ctx.beginPath();
+ctx.arc(300, 75, 50, 0, 2 * Math.PI);
+ctx.fillStyle = 'red';
+ctx.fill();
+&lt;/script&gt;</code></pre>
+
+            <h3>SVG Integration</h3>
+            <p>SVG (Scalable Vector Graphics) can be embedded directly in HTML.</p>
+            
+            <h4>🔧 Inline SVG Example</h4>
+            <pre><code>&lt;svg width="200" height="200"&gt;
+    &lt;circle cx="100" cy="100" r="80" stroke="black" stroke-width="3" fill="yellow" /&gt;
+    &lt;text x="100" y="105" font-family="Arial" font-size="16" fill="black" text-anchor="middle"&gt;SVG&lt;/text&gt;
+&lt;/svg&gt;</code></pre>
+
+            <h4>✅ Working SVG Example:</h4>
+            <svg width="200" height="200">
+                <circle cx="100" cy="100" r="80" stroke="black" stroke-width="3" fill="yellow" />
+                <text x="100" y="105" font-family="Arial" font-size="16" fill="black" text-anchor="middle">SVG</text>
+            </svg>
+
+            <h3>Figure and Figcaption</h3>
+            <p>Use &lt;figure&gt; and &lt;figcaption&gt; for images, diagrams, and other content with captions.</p>
+            
+            <h4>🔧 Figure Example</h4>
+            <pre><code>&lt;figure&gt;
+    &lt;svg width="150" height="100"&gt;
+        &lt;rect width="150" height="100" fill="lightblue" stroke="navy" stroke-width="2"/&gt;
+        &lt;text x="75" y="55" text-anchor="middle" fill="navy"&gt;Chart&lt;/text&gt;
+    &lt;/svg&gt;
+    &lt;figcaption&gt;Figure 1: Sample chart showing data visualization&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+
+            <h4>✅ Working Figure Example:</h4>
+            <figure>
+                <svg width="150" height="100">
+                    <rect width="150" height="100" fill="lightblue" stroke="navy" stroke-width="2"/>
+                    <text x="75" y="55" text-anchor="middle" fill="navy">Chart</text>
+                </svg>
+                <figcaption><em>Figure 1: Sample chart showing data visualization</em></figcaption>
+            </figure>
+
+            <h3>🎯 Graphics Best Practices</h3>
+            <ul>
+                <li><strong>Canvas vs SVG:</strong> Use Canvas for pixel-based graphics, SVG for vector graphics</li>
+                <li><strong>Accessibility:</strong> Always provide fallback content and alt text</li>
+                <li><strong>Performance:</strong> Canvas is better for complex animations, SVG for simple graphics</li>
+                <li><strong>Scalability:</strong> SVG scales perfectly, Canvas requires different resolutions</li>
+            </ul>
+            <hr>
+        </section>
+
+        <!-- APIs Section -->
+        <section id="apis">
+            <h2>⚡ Advanced HTML5 APIs</h2>
+            <p><a href="#home">← Back to Home</a></p>
+            
+            <h3>Data Attributes</h3>
+            <p>Custom data attributes allow you to store extra information on HTML elements.</p>
+            
+            <h4>🔧 Data Attributes Example</h4>
+            <pre><code>&lt;div data-user-id="12345" data-user-role="admin" data-last-login="2025-09-16"&gt;
+    User Dashboard
+&lt;/div&gt;
+
+&lt;button data-action="delete" data-target="user-12345" data-confirm="true"&gt;
+    Delete User
+&lt;/button&gt;
+
+&lt;article data-category="technology" data-tags="html,css,javascript" data-difficulty="intermediate"&gt;
+    &lt;h3&gt;Web Development Guide&lt;/h3&gt;
+    &lt;p&gt;Learn modern web development...&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+
+            <h4>✅ Working Data Attributes Example:</h4>
+            <div data-user-id="12345" data-user-role="admin" data-last-login="2025-09-16">
+                <strong>User Dashboard</strong> (Inspect this element to see data attributes)
+            </div>
+
+            <h3>Microdata</h3>
+            <p>Microdata helps search engines understand your content better.</p>
+            
+            <h4>🔧 Microdata Example (Schema.org)</h4>
+            <pre><code>&lt;div itemscope itemtype="https://schema.org/Person"&gt;
+    &lt;h2 itemprop="name"&gt;John Doe&lt;/h2&gt;
+    &lt;p&gt;Job Title: &lt;span itemprop="jobTitle"&gt;Web Developer&lt;/span&gt;&lt;/p&gt;
+    &lt;p&gt;Company: &lt;span itemprop="worksFor" itemscope itemtype="https://schema.org/Organization"&gt;
+        &lt;span itemprop="name"&gt;Tech Solutions Inc.&lt;/span&gt;
+    &lt;/span&gt;&lt;/p&gt;
+    &lt;p&gt;Email: &lt;a href="mailto:john@example.com" itemprop="email"&gt;john@example.com&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;Phone: &lt;span itemprop="telephone"&gt;(555) 123-4567&lt;/span&gt;&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+
+            <h4>✅ Working Microdata Example:</h4>
+            <div itemscope itemtype="https://schema.org/Person">
+                <h4 itemprop="name">John Doe</h4>
+                <p>Job Title: <span itemprop="jobTitle">Web Developer</span></p>
+                <p>Company: <span itemprop="worksFor" itemscope itemtype="https://schema.org/Organization">
+                    <span itemprop="name">Tech Solutions Inc.</span>
+                </span></p>
+                <p>Email: <a href="mailto:john@example.com" itemprop="email">john@example.com</a></p>
+                <p>Phone: <span itemprop="telephone">(555) 123-4567</span></p>
+            </div>
+
+            <h3>Geolocation API</h3>
+            <p>The Geolocation API allows web applications to access the user's location.</p>
+            
+            <h4>🔧 Geolocation Example</h4>
+            <pre><code>&lt;button onclick="getLocation()"&gt;Get My Location&lt;/button&gt;
+&lt;p id="location-result"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+function getLocation() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(showPosition, showError);
+    } else {
+        document.getElementById("location-result").innerHTML = 
+            "Geolocation is not supported by this browser.";
+    }
+}
+
+function showPosition(position) {
+    document.getElementById("location-result").innerHTML = 
+        "Latitude: " + position.coords.latitude + 
+        "&lt;br&gt;Longitude: " + position.coords.longitude;
+}
+
+function showError(error) {
+    var message = "";
+    switch(error.code) {
+        case error.PERMISSION_DENIED:
+            message = "User denied the request for Geolocation.";
+            break;
+        case error.POSITION_UNAVAILABLE:
+            message = "Location information is unavailable.";
+            break;
+        case error.TIMEOUT:
+            message = "The request to get user location timed out.";
+            break;
+        default:
+            message = "An unknown error occurred.";
+    }
+    document.getElementById("location-result").innerHTML = message;
+}
+&lt;/script&gt;</code></pre>
+
+            <h3>Web Storage API</h3>
+            <p>Store data locally in the user's browser with localStorage and sessionStorage.</p>
+            
+            <h4>🔧 Web Storage Example</h4>
+            <pre><code>&lt;!-- HTML --&gt;
+&lt;input type="text" id="user-input" placeholder="Enter some text"&gt;
+&lt;button onclick="saveToLocal()"&gt;Save to LocalStorage&lt;/button&gt;
+&lt;button onclick="loadFromLocal()"&gt;Load from LocalStorage&lt;/button&gt;
+&lt;button onclick="clearLocal()"&gt;Clear LocalStorage&lt;/button&gt;
+&lt;p id="storage-result"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+function saveToLocal() {
+    var text = document.getElementById('user-input').value;
+    localStorage.setItem('userData', text);
+    document.getElementById('storage-result').innerHTML = 'Data saved!';
+}
+
+function loadFromLocal() {
+    var data = localStorage.getItem('userData');
+    if (data) {
+        document.getElementById('user-input').value = data;
+        document.getElementById('storage-result').innerHTML = 'Data loaded!';
+    } else {
+        document.getElementById('storage-result').innerHTML = 'No data found!';
+    }
+}
+
+function clearLocal() {
+    localStorage.removeItem('userData');
+    document.getElementById('user-input').value = '';
+    document.getElementById('storage-result').innerHTML = 'Data cleared!';
+}
+&lt;/script&gt;</code></pre>
+
+            <h3>🔗 Available HTML5 APIs</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Purpose</th>
+                        <th>Browser Support</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Geolocation</td>
+                        <td>Access user's geographic location</td>
+                        <td>Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>Web Storage</td>
+                        <td>Store data locally in browser</td>
+                        <td>Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>Drag and Drop</td>
+                        <td>Enable drag and drop functionality</td>
+                        <td>Good</td>
+                    </tr>
+                    <tr>
+                        <td>Canvas</td>
+                        <td>Draw graphics and animations</td>
+                        <td>Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>Web Workers</td>
+                        <td>Run scripts in background threads</td>
+                        <td>Good</td>
+                    </tr>
+                    <tr>
+                        <td>WebSocket</td>
+                        <td>Real-time communication</td>
+                        <td>Excellent</td>
+                    </tr>
+                </tbody>
+            </table>
+            <hr>
+        </section>
+
+        <!-- Tables Section -->
+        <section id="tables">
+            <h2>📊 Advanced Tables & Data Elements</h2>
+            <p><a href="#home">← Back to Home</a></p>
+            
+            <h3>Advanced Table Structure</h3>
+            <p>HTML5 provides semantic elements for creating well-structured, accessible tables.</p>
+            
+            <h4>🔧 Complete Table Example</h4>
+            <pre><code>&lt;table&gt;
+    &lt;caption&gt;Employee Sales Data - Q3 2025&lt;/caption&gt;
+    &lt;colgroup&gt;
+        &lt;col style="background-color: #f0f0f0"&gt;
+        &lt;col span="2" style="background-color: #e0f0ff"&gt;
+        &lt;col style="background-color: #fff0f0"&gt;
+    &lt;/colgroup&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;Employee&lt;/th&gt;
+            &lt;th scope="col"&gt;July&lt;/th&gt;
+            &lt;th scope="col"&gt;August&lt;/th&gt;
+            &lt;th scope="col"&gt;September&lt;/th&gt;
+            &lt;th scope="col"&gt;Total&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;Alice Johnson&lt;/th&gt;
+            &lt;td&gt;$15,000&lt;/td&gt;
+            &lt;td&gt;$18,000&lt;/td&gt;
+            &lt;td&gt;$22,000&lt;/td&gt;
+            &lt;td&gt;&lt;strong&gt;$55,000&lt;/strong&gt;&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;Bob Smith&lt;/th&gt;
+            &lt;td&gt;$12,000&lt;/td&gt;
+            &lt;td&gt;$16,000&lt;/td&gt;
+            &lt;td&gt;$19,000&lt;/td&gt;
+            &lt;td&gt;&lt;strong&gt;$47,000&lt;/strong&gt;&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;Carol Williams&lt;/th&gt;
+            &lt;td&gt;$20,000&lt;/td&gt;
+            &lt;td&gt;$25,000&lt;/td&gt;
+            &lt;td&gt;$28,000&lt;/td&gt;
+            &lt;td&gt;&lt;strong&gt;$73,000&lt;/strong&gt;&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;Total&lt;/th&gt;
+            &lt;td&gt;&lt;strong&gt;$47,000&lt;/strong&gt;&lt;/td&gt;
+            &lt;td&gt;&lt;strong&gt;$59,000&lt;/strong&gt;&lt;/td&gt;
+            &lt;td&gt;&lt;strong&gt;$69,000&lt;/strong&gt;&lt;/td&gt;
+            &lt;td&gt;&lt;strong&gt;$175,000&lt;/strong&gt;&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+
+            <h4>✅ Working Table Example:</h4>
+            <table border="1">
+                <caption><strong>Employee Sales Data - Q3 2025</strong></caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Employee</th>
+                        <th scope="col">July</th>
+                        <th scope="col">August</th>
+                        <th scope="col">September</th>
+                        <th scope="col">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Alice Johnson</th>
+                        <td>$15,000</td>
+                        <td>$18,000</td>
+                        <td>$22,000</td>
+                        <td><strong>$55,000</strong></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Bob Smith</th>
+                        <td>$12,000</td>
+                        <td>$16,000</td>
+                        <td>$19,000</td>
+                        <td><strong>$47,000</strong></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Carol Williams</th>
+                        <td>$20,000</td>
+                        <td>$25,000</td>
+                        <td>$28,000</td>
+                        <td><strong>$73,000</strong></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total</th>
+                        <td><strong>$47,000</strong></td>
+                        <td><strong>$59,000</strong></td>
+                        <td><strong>$69,000</strong></td>
+                        <td><strong>$175,000</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <h3>Progress and Meter Elements</h3>
+            <p>HTML5 provides elements for showing progress and scalar measurements.</p>
+            
+            <h4>🔧 Progress Element</h4>
+            <pre><code>&lt;!-- Progress bar with value --&gt;
+&lt;label for="file-progress"&gt;File upload progress:&lt;/label&gt;
+&lt;progress id="file-progress" value="75" max="100"&gt;75%&lt;/progress&gt;
+
+&lt;!-- Indeterminate progress --&gt;
+&lt;label for="loading"&gt;Loading:&lt;/label&gt;
+&lt;progress id="loading"&gt;Loading...&lt;/progress&gt;</code></pre>
+
+            <h4>✅ Working Progress Examples:</h4>
+            <label for="file-progress-demo">File upload progress:</label><br>
+            <progress id="file-progress-demo" value="75" max="100">75%</progress> 75%<br><br>
+
+            <label for="loading-demo">Loading:</label><br>
+            <progress id="loading-demo">Loading...</progress> (Indeterminate)<br><br>
+
+            <h4>🔧 Meter Element</h4>
+            <pre><code>&lt;!-- Disk usage --&gt;
+&lt;label for="disk-usage"&gt;Disk usage:&lt;/label&gt;
+&lt;meter id="disk-usage" value="0.6" min="0" max="1"&gt;60%&lt;/meter&gt;
+
+&lt;!-- Temperature with optimal range --&gt;
+&lt;label for="temperature"&gt;Room temperature:&lt;/label&gt;
+&lt;meter id="temperature" value="22" min="10" max="30" optimum="20" low="15" high="25"&gt;22°C&lt;/meter&gt;
+
+&lt;!-- Score with specific values --&gt;
+&lt;label for="test-score"&gt;Test score:&lt;/label&gt;
+&lt;meter id="test-score" value="85" min="0" max="100" low="60" high="90" optimum="100"&gt;85%&lt;/meter&gt;</code></pre>
+
+            <h4>✅ Working Meter Examples:</h4>
+            <label for="disk-usage-demo">Disk usage:</label><br>
+            <meter id="disk-usage-demo" value="0.6" min="0" max="1">60%</meter> 60%<br><br>
+
+            <label for="temperature-demo">Room temperature:</label><br>
+            <meter id="temperature-demo" value="22" min="10" max="30" optimum="20" low="15" high="25">22°C</meter> 22°C<br><br>
+
+            <label for="test-score-demo">Test score:</label><br>
+            <meter id="test-score-demo" value="85" min="0" max="100" low="60" high="90" optimum="100">85%</meter> 85%<br><br>
+
+            <h3>Output Element</h3>
+            <p>The &lt;output&gt; element represents the result of a calculation.</p>
+            
+            <h4>🔧 Output Example</h4>
+            <pre><code>&lt;form oninput="result.value=parseInt(a.value)+parseInt(b.value)"&gt;
+    &lt;label for="a"&gt;First number:&lt;/label&gt;
+    &lt;input type="number" id="a" name="a" value="5"&gt;
+    
+    &lt;label for="b"&gt;Second number:&lt;/label&gt;
+    &lt;input type="number" id="b" name="b" value="3"&gt;
+    
+    &lt;p&gt;Result: &lt;output name="result" for="a b"&gt;8&lt;/output&gt;&lt;/p&gt;
+&lt;/form&gt;</code></pre>
+
+            <h4>✅ Working Output Example:</h4>
+            <form oninput="result.value=parseInt(a.value)+parseInt(b.value)">
+                <label for="a-demo">First number:</label><br>
+                <input type="number" id="a-demo" name="a" value="5"><br><br>
+                
+                <label for="b-demo">Second number:</label><br>
+                <input type="number" id="b-demo" name="b" value="3"><br><br>
+                
+                <p><strong>Result:</strong> <output name="result" for="a b">8</output></p>
+            </form>
+            <hr>
+        </section>
+
+        <!-- Interactive Elements Section -->
+        <section id="interactive">
+            <h2>🔧 Interactive Elements</h2>
+            <p><a href="#home">← Back to Home</a></p>
+            
+            <h3>Details and Summary</h3>
+            <p>Create collapsible content sections with native HTML elements.</p>
+            
+            <h4>🔧 Details/Summary Example</h4>
+            <pre><code>&lt;details&gt;
+    &lt;summary&gt;Click to expand: HTML5 Features&lt;/summary&gt;
+    &lt;p&gt;HTML5 introduced many new features including:&lt;/p&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Semantic elements&lt;/li&gt;
+        &lt;li&gt;New input types&lt;/li&gt;
+        &lt;li&gt;Multimedia support&lt;/li&gt;
+        &lt;li&gt;Canvas and SVG&lt;/li&gt;
+        &lt;li&gt;Local storage&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/details&gt;
+
+&lt;details open&gt;
+    &lt;summary&gt;This section is open by default&lt;/summary&gt;
+    &lt;p&gt;Use the 'open' attribute to make a details element expanded by default.&lt;/p&gt;
+&lt;/details&gt;</code></pre>
+
+            <h4>✅ Working Details/Summary Examples:</h4>
+            <details>
+                <summary><strong>Click to expand: HTML5 Features</strong></summary>
+                <p>HTML5 introduced many new features including:</p>
+                <ul>
+                    <li>Semantic elements</li>
+                    <li>New input types</li>
+                    <li>Multimedia support</li>
+                    <li>Canvas and SVG</li>
+                    <li>Local storage</li>
+                </ul>
+            </details>
+
+            <details open>
+                <summary><strong>This section is open by default</strong></summary>
+                <p>Use the 'open' attribute to make a details element expanded by default.</p>
+            </details>
+
+            <h3>Dialog Element</h3>
+            <p>Create modal dialogs with native HTML.</p>
+            
+            <h4>🔧 Dialog Example</h4>
+            <pre><code>&lt;button onclick="document.getElementById('myDialog').showModal()"&gt;Open Dialog&lt;/button&gt;
+
+&lt;dialog id="myDialog"&gt;
+    &lt;form method="dialog"&gt;
+        &lt;h3&gt;Dialog Title&lt;/h3&gt;
+        &lt;p&gt;This is a modal dialog. It overlays the page content.&lt;/p&gt;
+        &lt;button type="submit"&gt;Close&lt;/button&gt;
+    &lt;/form&gt;
+&lt;/dialog&gt;</code></pre>
+
+            <h3>Keyboard Navigation</h3>
+            <p>Use tabindex and keyboard navigation attributes for accessibility.</p>
+            
+            <h4>🔧 Keyboard Navigation Example</h4>
+            <pre><code>&lt;!-- Custom tab order --&gt;
+&lt;input type="text" tabindex="3" placeholder="Third in tab order"&gt;
+&lt;input type="text" tabindex="1" placeholder="First in tab order"&gt;
+&lt;input type="text" tabindex="2" placeholder="Second in tab order"&gt;
+
+&lt;!-- Keyboard accessible custom button --&gt;
+&lt;div role="button" tabindex="0" onclick="alert('Clicked!')" 
+     onkeydown="if(event.key==='Enter'||event.key===' ') alert('Activated!')"&gt;
+    Custom Button (Press Enter or Space)
+&lt;/div&gt;</code></pre>
+
+            <h4>✅ Working Keyboard Navigation Example:</h4>
+            <p><em>Try tabbing through these inputs to see the custom order:</em></p>
+            <input type="text" tabindex="3" placeholder="Third in tab order"><br><br>
+            <input type="text" tabindex="1" placeholder="First in tab order"><br><br>
+            <input type="text" tabindex="2" placeholder="Second in tab order"><br><br>
+
+            <h3>ARIA Attributes</h3>
+            <p>Improve accessibility with ARIA (Accessible Rich Internet Applications) attributes.</p>
+            
+            <h4>🔧 ARIA Example</h4>
+            <pre><code>&lt;!-- Progress indicator with ARIA --&gt;
+&lt;div role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Upload progress"&gt;
+    Progress: 75%
+&lt;/div&gt;
+
+&lt;!-- Alert message --&gt;
+&lt;div role="alert" aria-live="assertive"&gt;
+    Error: Please fill in all required fields.
+&lt;/div&gt;
+
+&lt;!-- Expandable content --&gt;
+&lt;button aria-expanded="false" aria-controls="content-panel" onclick="togglePanel()"&gt;
+    Show/Hide Content
+&lt;/button&gt;
+&lt;div id="content-panel" aria-hidden="true"&gt;
+    &lt;p&gt;This content can be shown or hidden.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+
+            <h4>✅ Working ARIA Example:</h4>
+            <div role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Upload progress">
+                <strong>Progress: 75%</strong>
+            </div><br>
+
+            <div role="alert" aria-live="polite">
+                <strong>⚠️ Notice:</strong> This is an example alert message.
+            </div><br>
+
+            <h3>🎯 Accessibility Best Practices</h3>
+            <ul>
+                <li><strong>Use semantic HTML:</strong> Choose the right element for the job</li>
+                <li><strong>Provide alt text:</strong> For images and graphics</li>
+                <li><strong>Use proper heading structure:</strong> h1, h2, h3 in logical order</li>
+                <li><strong>Ensure keyboard navigation:</strong> All interactive elements should be accessible via keyboard</li>
+                <li><strong>Use ARIA when needed:</strong> To enhance semantics for screen readers</li>
+                <li><strong>Test with screen readers:</strong> Verify your content is accessible</li>
+                <li><strong>Provide sufficient color contrast:</strong> For users with visual impairments</li>
+            </ul>
+            <hr>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>📚 Additional Resources</h2>
+        <p><strong>Continue Learning:</strong></p>
+        <ul>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Documentation</a></li>
+            <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
+            <li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
+            <li><a href="https://validator.w3.org/" target="_blank">W3C HTML Validator</a></li>
+        </ul>
+        
+        <hr>
+        <p><em>© 2025 Advanced HTML Learning Center. Built with pure HTML5 - no CSS, no JavaScript!</em></p>
+        <p><small>Last updated: September 16, 2025</small></p>
+    </footer>
+</body>
+</html>
