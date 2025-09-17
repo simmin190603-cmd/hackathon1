@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>Semantic HTML</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="forms.html">← Previous: Forms</a> | <a href="global-attributes.html">Next: Global Attributes →</a></p>
+    
+    <h2>Introduction to Semantic HTML</h2>
+    
+    <p>Semantic HTML uses elements that clearly describe their meaning to both the browser and the developer. Instead of using generic elements like &lt;div&gt; and &lt;span&gt; everywhere, semantic elements provide context and structure to your content.</p>
+    
+    <h2>Benefits of Semantic HTML</h2>
+    
+    <ul>
+        <li><strong>Accessibility:</strong> Screen readers can better understand and navigate content</li>
+        <li><strong>SEO:</strong> Search engines better understand page structure and content</li>
+        <li><strong>Maintainability:</strong> Code is more readable and easier to maintain</li>
+        <li><strong>Styling:</strong> CSS can target semantic elements more effectively</li>
+        <li><strong>Future-proof:</strong> Works better with new technologies and browsers</li>
+    </ul>
+    
+    <h2>Document Structure Elements</h2>
+    
+    <h3>The &lt;main&gt; Element</h3>
+    
+    <p>The &lt;main&gt; element represents the dominant content of the document. There should be only one &lt;main&gt; element per page.</p>
+    
+    <main>
+        <h2>Article Title</h2>
+        <p>This is the main content of the page.</p>
+    </main>
+    
+    <pre>
+&lt;main&gt;
+    &lt;h1&gt;Page Title&lt;/h1&gt;
+    &lt;p&gt;Main content goes here.&lt;/p&gt;
+&lt;/main&gt;
+    </pre>
+    
+    <h3>The &lt;header&gt; Element</h3>
+    
+    <p>The &lt;header&gt; element represents introductory content, typically containing navigation, logos, or headings.</p>
+    
+    <header>
+        <h1>Website Name</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <pre>
+&lt;header&gt;
+    &lt;h1&gt;Website Name&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;a href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="/about"&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+    </pre>
+    
+    <h3>The &lt;footer&gt; Element</h3>
+    
+    <p>The &lt;footer&gt; element represents footer content, typically containing copyright, contact information, or links.</p>
+    
+    <footer>
+        <p>&copy; 2025 HTML Learning Resource. All rights reserved.</p>
+        <p><a href="mailto:contact@example.com">Contact Us</a> | <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+    
+    <pre>
+&lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2025 Company Name. All rights reserved.&lt;/p&gt;
+    &lt;p&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt; | &lt;a href="privacy.html"&gt;Privacy&lt;/a&gt;&lt;/p&gt;
+&lt;/footer&gt;
+    </pre>
+    
+    <h3>The &lt;nav&gt; Element</h3>
+    
+    <p>The &lt;nav&gt; element defines a set of navigation links.</p>
+    
+    <nav>
+        <h2>Table of Contents</h2>
+        <ol>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#elements">Semantic Elements</a></li>
+        </ol>
+    </nav>
+    
+    <pre>
+&lt;nav&gt;
+    &lt;h2&gt;Site Navigation&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="products.html"&gt;Products&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;
+    </pre>
+    
+    <h2>Content Sectioning Elements</h2>
+    
+    <h3>The &lt;section&gt; Element</h3>
+    
+    <p>The &lt;section&gt; element represents a generic section of content, typically with a heading.</p>
+    
+    <section>
+        <h2>About Our Services</h2>
+        <p>We provide comprehensive web development services including HTML, CSS, and JavaScript development.</p>
+    </section>
+    
+    <section>
+        <h2>Our Team</h2>
+        <p>Our experienced team consists of skilled developers and designers.</p>
+    </section>
+    
+    <pre>
+&lt;section&gt;
+    &lt;h2&gt;Section Title&lt;/h2&gt;
+    &lt;p&gt;Section content goes here.&lt;/p&gt;
+&lt;/section&gt;
+    </pre>
+    
+    <h3>The &lt;article&gt; Element</h3>
+    
+    <p>The &lt;article&gt; element represents a complete, independent piece of content that could be distributed separately.</p>
+    
+    <article>
+        <header>
+            <h2>Understanding Semantic HTML</h2>
+            <p>Published on <time datetime="2025-09-18">September 18, 2025</time></p>
+        </header>
+        
+        <p>Semantic HTML is a way of writing HTML that emphasizes the meaning of the information in webpages and web applications rather than just its appearance.</p>
+        
+        <p>By using semantic elements, we can create more accessible and meaningful web content.</p>
+        
+        <footer>
+            <p>Tags: <a href="#html">HTML</a>, <a href="#semantic">Semantic</a>, <a href="#accessibility">Accessibility</a></p>
+        </footer>
+    </article>
+    
+    <pre>
+&lt;article&gt;
+    &lt;header&gt;
+        &lt;h2&gt;Article Title&lt;/h2&gt;
+        &lt;p&gt;Published on &lt;time datetime="2025-09-18"&gt;September 18, 2025&lt;/time&gt;&lt;/p&gt;
+    &lt;/header&gt;
+    
+    &lt;p&gt;Article content goes here.&lt;/p&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;Tags: HTML, Semantic, Web Development&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/article&gt;
+    </pre>
+    
+    <h3>The &lt;aside&gt; Element</h3>
+    
+    <p>The &lt;aside&gt; element represents content that is tangentially related to the main content.</p>
+    
+    <aside>
+        <h3>Related Links</h3>
+        <ul>
+            <li><a href="html-basics.html">HTML Basics</a></li>
+            <li><a href="text-elements.html">Text Elements</a></li>
+            <li><a href="forms.html">HTML Forms</a></li>
+        </ul>
+    </aside>
+    
+    <aside>
+        <h3>Quick Tip</h3>
+        <p>Always use semantic elements when their meaning matches your content's purpose!</p>
+    </aside>
+    
+    <pre>
+&lt;aside&gt;
+    &lt;h3&gt;Sidebar Content&lt;/h3&gt;
+    &lt;p&gt;This content is related but separate from the main content.&lt;/p&gt;
+&lt;/aside&gt;
+    </pre>
+    
+    <h2>Text-Level Semantic Elements</h2>
+    
+    <h3>The &lt;mark&gt; Element</h3>
+    
+    <p>The &lt;mark&gt; element represents highlighted text for reference purposes.</p>
+    
+    <p>The most important rule in HTML is to use <mark>semantic elements</mark> whenever possible.</p>
+    
+    <pre>&lt;p&gt;Search results for "HTML": &lt;mark&gt;HTML&lt;/mark&gt; is a markup language.&lt;/p&gt;</pre>
+    
+    <h3>The &lt;time&gt; Element</h3>
+    
+    <p>The &lt;time&gt; element represents a specific period in time.</p>
+    
+    <p>The meeting is scheduled for <time datetime="2025-09-18T14:00">September 18, 2025 at 2:00 PM</time>.</p>
+    <p>This article was published <time datetime="2025-09-18">today</time>.</p>
+    
+    <pre>
+&lt;time datetime="2025-09-18T14:00"&gt;September 18, 2025 at 2:00 PM&lt;/time&gt;
+&lt;time datetime="2025-09-18"&gt;September 18, 2025&lt;/time&gt;
+    </pre>
+    
+    <h3>The &lt;address&gt; Element</h3>
+    
+    <p>The &lt;address&gt; element provides contact information for its nearest ancestor.</p>
+    
+    <address>
+        Contact the author:<br>
+        <a href="mailto:john@example.com">john@example.com</a><br>
+        Phone: <a href="tel:+1234567890">(123) 456-7890</a>
+    </address>
+    
+    <pre>
+&lt;address&gt;
+    Written by &lt;a href="mailto:author@example.com"&gt;John Doe&lt;/a&gt;&lt;br&gt;
+    Visit us at: 123 Main Street, City, State 12345
+&lt;/address&gt;
+    </pre>
+    
+    <h2>Interactive Elements</h2>
+    
+    <h3>The &lt;details&gt; and &lt;summary&gt; Elements</h3>
+    
+    <p>The &lt;details&gt; element creates a disclosure widget, and &lt;summary&gt; provides a summary or label.</p>
+    
+    <details>
+        <summary>What is Semantic HTML?</summary>
+        <p>Semantic HTML refers to the use of HTML markup to reinforce the semantics, or meaning, of the information in webpages and web applications rather than merely to define its presentation or look.</p>
+    </details>
+    
+    <details open>
+        <summary>Benefits of Semantic HTML</summary>
+        <ul>
+            <li>Better accessibility for screen readers</li>
+            <li>Improved SEO</li>
+            <li>Cleaner, more maintainable code</li>
+            <li>Better browser support</li>
+        </ul>
+    </details>
+    
+    <pre>
+&lt;details&gt;
+    &lt;summary&gt;Click to expand&lt;/summary&gt;
+    &lt;p&gt;Hidden content goes here.&lt;/p&gt;
+&lt;/details&gt;
+    </pre>
+    
+    <h2>Complete Semantic HTML Example</h2>
+    
+    <p>Here's a complete example showing semantic HTML structure:</p>
+    
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Semantic HTML Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Tech Blog&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="/articles"&gt;Articles&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="/about"&gt;About&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+        &lt;article&gt;
+            &lt;header&gt;
+                &lt;h2&gt;Introduction to Web Accessibility&lt;/h2&gt;
+                &lt;p&gt;Published &lt;time datetime="2025-09-18"&gt;September 18, 2025&lt;/time&gt; by &lt;address&gt;&lt;a href="mailto:author@example.com"&gt;Jane Smith&lt;/a&gt;&lt;/address&gt;&lt;/p&gt;
+            &lt;/header&gt;
+
+            &lt;section&gt;
+                &lt;h3&gt;What is Web Accessibility?&lt;/h3&gt;
+                &lt;p&gt;Web accessibility means that people with disabilities can use the Web.&lt;/p&gt;
+            &lt;/section&gt;
+
+            &lt;section&gt;
+                &lt;h3&gt;Why It Matters&lt;/h3&gt;
+                &lt;p&gt;Accessibility is important because it ensures equal access to information.&lt;/p&gt;
+            &lt;/section&gt;
+
+            &lt;footer&gt;
+                &lt;p&gt;Tags: &lt;a href="/tag/accessibility"&gt;Accessibility&lt;/a&gt;, &lt;a href="/tag/html"&gt;HTML&lt;/a&gt;&lt;/p&gt;
+            &lt;/footer&gt;
+        &lt;/article&gt;
+
+        &lt;aside&gt;
+            &lt;h3&gt;Related Articles&lt;/h3&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="/semantic-html"&gt;Semantic HTML Guide&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="/aria-labels"&gt;ARIA Labels Explained&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/aside&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2025 Tech Blog. All rights reserved.&lt;/p&gt;
+        &lt;nav&gt;
+            &lt;a href="/privacy"&gt;Privacy Policy&lt;/a&gt; |
+            &lt;a href="/terms"&gt;Terms of Service&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    
+    <h2>Semantic vs Non-Semantic Elements</h2>
+    
+    <h3>Non-Semantic Approach (Avoid)</h3>
+    
+    <pre>
+&lt;div class="header"&gt;
+    &lt;div class="logo"&gt;Website Name&lt;/div&gt;
+    &lt;div class="nav"&gt;
+        &lt;div class="nav-item"&gt;&lt;a href="/"&gt;Home&lt;/a&gt;&lt;/div&gt;
+        &lt;div class="nav-item"&gt;&lt;a href="/about"&gt;About&lt;/a&gt;&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="main-content"&gt;
+    &lt;div class="article"&gt;
+        &lt;div class="title"&gt;Article Title&lt;/div&gt;
+        &lt;div class="content"&gt;Article content...&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="sidebar"&gt;
+    &lt;div class="widget"&gt;Sidebar content...&lt;/div&gt;
+&lt;/div&gt;
+    </pre>
+    
+    <h3>Semantic Approach (Preferred)</h3>
+    
+    <pre>
+&lt;header&gt;
+    &lt;h1&gt;Website Name&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;a href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="/about"&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Article Title&lt;/h2&gt;
+        &lt;p&gt;Article content...&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;aside&gt;
+    &lt;section&gt;
+        &lt;h3&gt;Related Links&lt;/h3&gt;
+        &lt;p&gt;Sidebar content...&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/aside&gt;
+    </pre>
+    
+    <h2>HTML5 Semantic Elements Reference</h2>
+    
+    <table border="1">
+        <caption>HTML5 Semantic Elements</caption>
+        <thead>
+            <tr>
+                <th>Element</th>
+                <th>Purpose</th>
+                <th>Common Use</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>&lt;header&gt;</td>
+                <td>Introductory content</td>
+                <td>Site header, article header</td>
+            </tr>
+            <tr>
+                <td>&lt;nav&gt;</td>
+                <td>Navigation links</td>
+                <td>Main menu, breadcrumbs</td>
+            </tr>
+            <tr>
+                <td>&lt;main&gt;</td>
+                <td>Main content</td>
+                <td>Primary page content</td>
+            </tr>
+            <tr>
+                <td>&lt;article&gt;</td>
+                <td>Independent content</td>
+                <td>Blog post, news article</td>
+            </tr>
+            <tr>
+                <td>&lt;section&gt;</td>
+                <td>Thematic grouping</td>
+                <td>Chapters, tabs</td>
+            </tr>
+            <tr>
+                <td>&lt;aside&gt;</td>
+                <td>Tangential content</td>
+                <td>Sidebar, related links</td>
+            </tr>
+            <tr>
+                <td>&lt;footer&gt;</td>
+                <td>Footer content</td>
+                <td>Site footer, article footer</td>
+            </tr>
+            <tr>
+                <td>&lt;figure&gt;</td>
+                <td>Self-contained content</td>
+                <td>Images with captions</td>
+            </tr>
+            <tr>
+                <td>&lt;time&gt;</td>
+                <td>Date/time information</td>
+                <td>Publication dates</td>
+            </tr>
+            <tr>
+                <td>&lt;mark&gt;</td>
+                <td>Highlighted text</td>
+                <td>Search results</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Best Practices for Semantic HTML</h2>
+    
+    <ol>
+        <li><strong>Choose elements by meaning, not appearance:</strong> Select elements based on what they represent, not how they look</li>
+        <li><strong>Use headings hierarchically:</strong> Use h1-h6 in logical order</li>
+        <li><strong>One main element per page:</strong> Each page should have exactly one &lt;main&gt; element</li>
+        <li><strong>Use landmarks appropriately:</strong> header, nav, main, aside, footer for page structure</li>
+        <li><strong>Provide meaningful text:</strong> Use descriptive headings and link text</li>
+        <li><strong>Group related content:</strong> Use section and article elements to organize content</li>
+        <li><strong>Test with screen readers:</strong> Verify that your semantic structure makes sense</li>
+    </ol>
+    
+    <h2>Common Mistakes to Avoid</h2>
+    
+    <ul>
+        <li>Using &lt;div&gt; when a semantic element exists</li>
+        <li>Multiple &lt;main&gt; elements on one page</li>
+        <li>Using headings for styling instead of structure</li>
+        <li>Skipping heading levels (h1 to h3, skipping h2)</li>
+        <li>Using &lt;section&gt; without a heading</li>
+        <li>Overusing &lt;article&gt; for non-standalone content</li>
+    </ul>
+    
+    <h2>Testing Semantic HTML</h2>
+    
+    <p>To test if your semantic HTML is effective:</p>
+    
+    <ul>
+        <li><strong>Use a screen reader:</strong> Test with NVDA, JAWS, or VoiceOver</li>
+        <li><strong>Check the outline:</strong> Use browser developer tools to view the document outline</li>
+        <li><strong>Validate your HTML:</strong> Use the W3C HTML validator</li>
+        <li><strong>Review accessibility:</strong> Use tools like axe or Lighthouse</li>
+        <li><strong>Remove CSS:</strong> Check if the content still makes sense without styling</li>
+    </ul>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="global-attributes.html">Global Attributes</a> to understand attributes that can be used with any HTML element.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="forms.html">← Previous: Forms</a> | <a href="global-attributes.html">Next: Global Attributes →</a></p>
+    
+</body>
+</html>

@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>HTML Tables</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="images-media.html">← Previous: Images and Media</a> | <a href="forms.html">Next: Forms →</a></p>
+    
+    <h2>Introduction to HTML Tables</h2>
+    
+    <p>HTML tables are used to display data in rows and columns. They're perfect for presenting structured information like schedules, price lists, comparison charts, and statistical data.</p>
+    
+    <h2>Basic Table Structure</h2>
+    
+    <p>A basic table consists of the &lt;table&gt; element containing rows (&lt;tr&gt;) and cells (&lt;td&gt; or &lt;th&gt;).</p>
+    
+    <h3>Simple Table Example</h3>
+    
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>John Doe</td>
+            <td>30</td>
+            <td>New York</td>
+        </tr>
+        <tr>
+            <td>Jane Smith</td>
+            <td>25</td>
+            <td>Los Angeles</td>
+        </tr>
+        <tr>
+            <td>Bob Johnson</td>
+            <td>35</td>
+            <td>Chicago</td>
+        </tr>
+    </table>
+    
+    <pre>
+&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+        &lt;th&gt;City&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;John Doe&lt;/td&gt;
+        &lt;td&gt;30&lt;/td&gt;
+        &lt;td&gt;New York&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Jane Smith&lt;/td&gt;
+        &lt;td&gt;25&lt;/td&gt;
+        &lt;td&gt;Los Angeles&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+    </pre>
+    
+    <h2>Table Elements</h2>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Element</th>
+                <th>Description</th>
+                <th>Purpose</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>&lt;table&gt;</td>
+                <td>Table container</td>
+                <td>Wraps the entire table</td>
+            </tr>
+            <tr>
+                <td>&lt;tr&gt;</td>
+                <td>Table row</td>
+                <td>Creates a horizontal row</td>
+            </tr>
+            <tr>
+                <td>&lt;th&gt;</td>
+                <td>Table header cell</td>
+                <td>Column or row headers</td>
+            </tr>
+            <tr>
+                <td>&lt;td&gt;</td>
+                <td>Table data cell</td>
+                <td>Regular data cells</td>
+            </tr>
+            <tr>
+                <td>&lt;thead&gt;</td>
+                <td>Table header section</td>
+                <td>Groups header content</td>
+            </tr>
+            <tr>
+                <td>&lt;tbody&gt;</td>
+                <td>Table body section</td>
+                <td>Groups main content</td>
+            </tr>
+            <tr>
+                <td>&lt;tfoot&gt;</td>
+                <td>Table footer section</td>
+                <td>Groups footer content</td>
+            </tr>
+            <tr>
+                <td>&lt;caption&gt;</td>
+                <td>Table caption</td>
+                <td>Describes the table</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Table Sections</h2>
+    
+    <p>Tables can be divided into semantic sections for better structure and styling:</p>
+    
+    <table border="1">
+        <caption>Monthly Sales Report</caption>
+        <thead>
+            <tr>
+                <th>Month</th>
+                <th>Product A</th>
+                <th>Product B</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>January</td>
+                <td>$1,200</td>
+                <td>$800</td>
+                <td>$2,000</td>
+            </tr>
+            <tr>
+                <td>February</td>
+                <td>$1,500</td>
+                <td>$900</td>
+                <td>$2,400</td>
+            </tr>
+            <tr>
+                <td>March</td>
+                <td>$1,100</td>
+                <td>$1,200</td>
+                <td>$2,300</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>Total</th>
+                <th>$3,800</th>
+                <th>$2,900</th>
+                <th>$6,700</th>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <pre>
+&lt;table border="1"&gt;
+    &lt;caption&gt;Monthly Sales Report&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Month&lt;/th&gt;
+            &lt;th&gt;Product A&lt;/th&gt;
+            &lt;th&gt;Product B&lt;/th&gt;
+            &lt;th&gt;Total&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;January&lt;/td&gt;
+            &lt;td&gt;$1,200&lt;/td&gt;
+            &lt;td&gt;$800&lt;/td&gt;
+            &lt;td&gt;$2,000&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Total&lt;/th&gt;
+            &lt;th&gt;$3,800&lt;/th&gt;
+            &lt;th&gt;$2,900&lt;/th&gt;
+            &lt;th&gt;$6,700&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;
+    </pre>
+    
+    <h2>Cell Spanning</h2>
+    
+    <h3>Colspan (Column Spanning)</h3>
+    
+    <p>Use <code>colspan</code> to make a cell span multiple columns:</p>
+    
+    <table border="1">
+        <tr>
+            <th colspan="3">Quarterly Report</th>
+        </tr>
+        <tr>
+            <th>Q1</th>
+            <th>Q2</th>
+            <th>Q3</th>
+        </tr>
+        <tr>
+            <td>$10,000</td>
+            <td>$12,000</td>
+            <td>$15,000</td>
+        </tr>
+    </table>
+    
+    <pre>
+&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th colspan="3"&gt;Quarterly Report&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Q1&lt;/th&gt;
+        &lt;th&gt;Q2&lt;/th&gt;
+        &lt;th&gt;Q3&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;$10,000&lt;/td&gt;
+        &lt;td&gt;$12,000&lt;/td&gt;
+        &lt;td&gt;$15,000&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+    </pre>
+    
+    <h3>Rowspan (Row Spanning)</h3>
+    
+    <p>Use <code>rowspan</code> to make a cell span multiple rows:</p>
+    
+    <table border="1">
+        <tr>
+            <th rowspan="3">2025</th>
+            <th>Q1</th>
+            <td>$10,000</td>
+        </tr>
+        <tr>
+            <th>Q2</th>
+            <td>$12,000</td>
+        </tr>
+        <tr>
+            <th>Q3</th>
+            <td>$15,000</td>
+        </tr>
+    </table>
+    
+    <pre>
+&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th rowspan="3"&gt;2025&lt;/th&gt;
+        &lt;th&gt;Q1&lt;/th&gt;
+        &lt;td&gt;$10,000&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Q2&lt;/th&gt;
+        &lt;td&gt;$12,000&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Q3&lt;/th&gt;
+        &lt;td&gt;$15,000&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+    </pre>
+    
+    <h2>Complex Table Example</h2>
+    
+    <p>Combining colspan and rowspan for complex layouts:</p>
+    
+    <table border="1">
+        <caption>Company Performance Overview</caption>
+        <thead>
+            <tr>
+                <th rowspan="2">Department</th>
+                <th colspan="2">2024</th>
+                <th colspan="2">2025</th>
+            </tr>
+            <tr>
+                <th>Revenue</th>
+                <th>Expenses</th>
+                <th>Revenue</th>
+                <th>Expenses</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>Sales</th>
+                <td>$50,000</td>
+                <td>$30,000</td>
+                <td>$65,000</td>
+                <td>$35,000</td>
+            </tr>
+            <tr>
+                <th>Marketing</th>
+                <td>$20,000</td>
+                <td>$25,000</td>
+                <td>$30,000</td>
+                <td>$28,000</td>
+            </tr>
+            <tr>
+                <th>Development</th>
+                <td>$40,000</td>
+                <td>$45,000</td>
+                <td>$55,000</td>
+                <td>$50,000</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>Total</th>
+                <td>$110,000</td>
+                <td>$100,000</td>
+                <td>$150,000</td>
+                <td>$113,000</td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <h2>Table Attributes</h2>
+    
+    <h3>Table Element Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>border</td>
+                <td>Border width (deprecated, use CSS)</td>
+                <td>border="1"</td>
+            </tr>
+            <tr>
+                <td>cellspacing</td>
+                <td>Space between cells (deprecated)</td>
+                <td>cellspacing="2"</td>
+            </tr>
+            <tr>
+                <td>cellpadding</td>
+                <td>Padding inside cells (deprecated)</td>
+                <td>cellpadding="5"</td>
+            </tr>
+            <tr>
+                <td>width</td>
+                <td>Table width (deprecated)</td>
+                <td>width="100%"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Cell Element Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>colspan</td>
+                <td>Number of columns to span</td>
+                <td>colspan="2"</td>
+            </tr>
+            <tr>
+                <td>rowspan</td>
+                <td>Number of rows to span</td>
+                <td>rowspan="3"</td>
+            </tr>
+            <tr>
+                <td>headers</td>
+                <td>Associated header cells</td>
+                <td>headers="header1 header2"</td>
+            </tr>
+            <tr>
+                <td>scope</td>
+                <td>Scope of header cell</td>
+                <td>scope="col" or scope="row"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Accessible Tables</h2>
+    
+    <h3>Using Headers Attribute</h3>
+    
+    <table border="1">
+        <caption>Student Grades</caption>
+        <thead>
+            <tr>
+                <th id="name">Student Name</th>
+                <th id="math">Math</th>
+                <th id="science">Science</th>
+                <th id="english">English</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th id="john" headers="name">John Smith</th>
+                <td headers="john math">85</td>
+                <td headers="john science">92</td>
+                <td headers="john english">78</td>
+            </tr>
+            <tr>
+                <th id="jane" headers="name">Jane Doe</th>
+                <td headers="jane math">91</td>
+                <td headers="jane science">87</td>
+                <td headers="jane english">94</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <pre>
+&lt;table border="1"&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th id="name"&gt;Student Name&lt;/th&gt;
+            &lt;th id="math"&gt;Math&lt;/th&gt;
+            &lt;th id="science"&gt;Science&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th id="john" headers="name"&gt;John Smith&lt;/th&gt;
+            &lt;td headers="john math"&gt;85&lt;/td&gt;
+            &lt;td headers="john science"&gt;92&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+    </pre>
+    
+    <h3>Using Scope Attribute</h3>
+    
+    <table border="1">
+        <caption>Sales by Region and Quarter</caption>
+        <thead>
+            <tr>
+                <th scope="col">Region</th>
+                <th scope="col">Q1</th>
+                <th scope="col">Q2</th>
+                <th scope="col">Q3</th>
+                <th scope="col">Q4</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">North</th>
+                <td>$10,000</td>
+                <td>$12,000</td>
+                <td>$14,000</td>
+                <td>$16,000</td>
+            </tr>
+            <tr>
+                <th scope="row">South</th>
+                <td>$8,000</td>
+                <td>$9,000</td>
+                <td>$11,000</td>
+                <td>$13,000</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Column Groups</h2>
+    
+    <p>Use &lt;colgroup&gt; and &lt;col&gt; elements to apply styles or attributes to entire columns:</p>
+    
+    <table border="1">
+        <colgroup>
+            <col>
+            <col span="2">
+            <col>
+        </colgroup>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Jan</th>
+                <th>Feb</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Widget A</td>
+                <td>100</td>
+                <td>120</td>
+                <td>220</td>
+            </tr>
+            <tr>
+                <td>Widget B</td>
+                <td>80</td>
+                <td>90</td>
+                <td>170</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <pre>
+&lt;table border="1"&gt;
+    &lt;colgroup&gt;
+        &lt;col&gt;
+        &lt;col span="2"&gt;
+        &lt;col&gt;
+    &lt;/colgroup&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Product&lt;/th&gt;
+            &lt;th&gt;Jan&lt;/th&gt;
+            &lt;th&gt;Feb&lt;/th&gt;
+            &lt;th&gt;Total&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+&lt;/table&gt;
+    </pre>
+    
+    <h2>Responsive Tables</h2>
+    
+    <p>For responsive design, consider these approaches:</p>
+    
+    <h3>Simple Responsive Table</h3>
+    
+    <p>Add horizontal scrolling for wide tables on small screens:</p>
+    
+    <div style="overflow-x: auto;">
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Supplier</th>
+                    <th>Last Updated</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Laptop</td>
+                    <td>Electronics</td>
+                    <td>$999</td>
+                    <td>25</td>
+                    <td>TechCorp</td>
+                    <td>2025-09-15</td>
+                </tr>
+                <tr>
+                    <td>Smartphone</td>
+                    <td>Electronics</td>
+                    <td>$699</td>
+                    <td>50</td>
+                    <td>MobileTech</td>
+                    <td>2025-09-14</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <pre>
+&lt;div style="overflow-x: auto;"&gt;
+    &lt;table&gt;
+        &lt;!-- Table content --&gt;
+    &lt;/table&gt;
+&lt;/div&gt;
+    </pre>
+    
+    <h2>Table Best Practices</h2>
+    
+    <ol>
+        <li><strong>Use semantic elements:</strong> thead, tbody, tfoot for structure</li>
+        <li><strong>Provide captions:</strong> Describe the table's purpose</li>
+        <li><strong>Use appropriate headers:</strong> th elements with scope attributes</li>
+        <li><strong>Keep it simple:</strong> Avoid overly complex nested structures</li>
+        <li><strong>Consider mobile users:</strong> Make tables responsive</li>
+        <li><strong>Use CSS for styling:</strong> Avoid deprecated HTML attributes</li>
+        <li><strong>Test accessibility:</strong> Ensure screen readers can navigate</li>
+    </ol>
+    
+    <h2>When NOT to Use Tables</h2>
+    
+    <p>Don't use tables for:</p>
+    <ul>
+        <li>Page layout (use CSS Grid or Flexbox instead)</li>
+        <li>Simple lists (use ul, ol, or dl)</li>
+        <li>Aligning non-tabular content</li>
+        <li>Creating columns of text</li>
+    </ul>
+    
+    <h2>Table Examples by Use Case</h2>
+    
+    <h3>Price Comparison Table</h3>
+    
+    <table border="1">
+        <caption>Hosting Plan Comparison</caption>
+        <thead>
+            <tr>
+                <th scope="col">Feature</th>
+                <th scope="col">Basic</th>
+                <th scope="col">Pro</th>
+                <th scope="col">Enterprise</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Storage</th>
+                <td>10 GB</td>
+                <td>100 GB</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <th scope="row">Bandwidth</th>
+                <td>100 GB</td>
+                <td>1 TB</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <th scope="row">Email Accounts</th>
+                <td>5</td>
+                <td>50</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <th scope="row">Price/Month</th>
+                <td>$5</td>
+                <td>$15</td>
+                <td>$50</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Schedule Table</h3>
+    
+    <table border="1">
+        <caption>Weekly Class Schedule</caption>
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">9:00 AM</th>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+            </tr>
+            <tr>
+                <th scope="row">10:00 AM</th>
+                <td>English</td>
+                <td>History</td>
+                <td>English</td>
+                <td>History</td>
+                <td>English</td>
+            </tr>
+            <tr>
+                <th scope="row">11:00 AM</th>
+                <td colspan="5">Break</td>
+            </tr>
+            <tr>
+                <th scope="row">11:30 AM</th>
+                <td>Art</td>
+                <td>Music</td>
+                <td>Art</td>
+                <td>Music</td>
+                <td>Assembly</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="forms.html">Forms</a> to understand how to collect user input.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="images-media.html">← Previous: Images and Media</a> | <a href="forms.html">Next: Forms →</a></p>
+    
+</body>
+</html>

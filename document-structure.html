@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Structure - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>Document Structure</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="html-basics.html">← Previous: HTML Basics</a> | <a href="text-elements.html">Next: Text Elements →</a></p>
+    
+    <h2>The HTML Document Structure</h2>
+    
+    <p>Every HTML document has a specific structure that browsers expect. Understanding this structure is fundamental to creating valid HTML pages.</p>
+    
+    <h2>The &lt;html&gt; Element</h2>
+    
+    <p>The <strong>&lt;html&gt;</strong> element is the root element of an HTML document. It contains all other elements and represents the document itself.</p>
+    
+    <h3>Basic Syntax</h3>
+    <pre>&lt;html lang="en"&gt;
+    &lt;!-- All other HTML content goes here --&gt;
+&lt;/html&gt;</pre>
+    
+    <h3>The lang Attribute</h3>
+    <p>The <code>lang</code> attribute specifies the language of the document:</p>
+    
+    <pre>
+&lt;html lang="en"&gt;      &lt;!-- English --&gt;
+&lt;html lang="es"&gt;      &lt;!-- Spanish --&gt;
+&lt;html lang="fr"&gt;      &lt;!-- French --&gt;
+&lt;html lang="de"&gt;      &lt;!-- German --&gt;
+&lt;html lang="zh"&gt;      &lt;!-- Chinese --&gt;
+    </pre>
+    
+    <p><strong>Benefits of the lang attribute:</strong></p>
+    <ul>
+        <li>Helps screen readers pronounce text correctly</li>
+        <li>Assists search engines in understanding content</li>
+        <li>Helps browsers with spell checking</li>
+        <li>Enables proper font selection for different languages</li>
+    </ul>
+    
+    <h2>The &lt;head&gt; Element</h2>
+    
+    <p>The <strong>&lt;head&gt;</strong> element contains metadata about the document that is not displayed on the page but is used by browsers, search engines, and other tools.</p>
+    
+    <h3>Basic Structure</h3>
+    <pre>&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;</pre>
+    
+    <h3>Essential Head Elements</h3>
+    
+    <h4>Character Encoding</h4>
+    <pre>&lt;meta charset="UTF-8"&gt;</pre>
+    <p>This should be the first element in the head. It tells the browser how to interpret the characters in the document.</p>
+    
+    <h4>Viewport Meta Tag</h4>
+    <pre>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</pre>
+    <p>Essential for responsive design. Controls how the page is displayed on mobile devices.</p>
+    
+    <h4>Page Description</h4>
+    <pre>&lt;meta name="description" content="Brief description of the page content"&gt;</pre>
+    <p>Used by search engines to display page descriptions in search results.</p>
+    
+    <h4>Keywords (Less Important Now)</h4>
+    <pre>&lt;meta name="keywords" content="html, tutorial, web development"&gt;</pre>
+    <p>Historically used for SEO, but most search engines now ignore this tag.</p>
+    
+    <h4>Author Information</h4>
+    <pre>&lt;meta name="author" content="John Doe"&gt;</pre>
+    
+    <h2>The &lt;title&gt; Element</h2>
+    
+    <p>The <strong>&lt;title&gt;</strong> element is required in every HTML document and defines the title that appears in the browser tab.</p>
+    
+    <h3>Examples</h3>
+    <pre>
+&lt;title&gt;Home Page - My Website&lt;/title&gt;
+&lt;title&gt;Contact Us | Company Name&lt;/title&gt;
+&lt;title&gt;HTML Tutorial - Learn Web Development&lt;/title&gt;
+    </pre>
+    
+    <h3>Title Best Practices</h3>
+    <ul>
+        <li>Keep titles under 60 characters for search results</li>
+        <li>Make titles descriptive and unique for each page</li>
+        <li>Include important keywords naturally</li>
+        <li>Use a consistent format across your site</li>
+    </ul>
+    
+    <h2>The &lt;body&gt; Element</h2>
+    
+    <p>The <strong>&lt;body&gt;</strong> element contains all the visible content of the web page.</p>
+    
+    <h3>Basic Structure</h3>
+    <pre>&lt;body&gt;
+    &lt;h1&gt;Main Heading&lt;/h1&gt;
+    &lt;p&gt;This content is visible to users.&lt;/p&gt;
+    &lt;!-- All visible content goes here --&gt;
+&lt;/body&gt;</pre>
+    
+    <h2>Complete Document Example</h2>
+    
+    <p>Here's a complete HTML document showing proper structure:</p>
+    
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;!-- Character encoding - must be first --&gt;
+    &lt;meta charset="UTF-8"&gt;
+    
+    &lt;!-- Viewport for responsive design --&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    
+    &lt;!-- Page metadata --&gt;
+    &lt;meta name="description" content="Learn HTML document structure with examples"&gt;
+    &lt;meta name="keywords" content="HTML, document structure, web development"&gt;
+    &lt;meta name="author" content="Web Developer"&gt;
+    
+    &lt;!-- Page title - appears in browser tab --&gt;
+    &lt;title&gt;Document Structure Tutorial&lt;/title&gt;
+    
+    &lt;!-- External resources would go here --&gt;
+    &lt;!-- &lt;link rel="stylesheet" href="styles.css"&gt; --&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- All visible content goes here --&gt;
+    &lt;h1&gt;Understanding HTML Document Structure&lt;/h1&gt;
+    &lt;p&gt;This is the visible content of the page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    
+    <h2>Additional Head Elements</h2>
+    
+    <h3>&lt;base&gt; Element</h3>
+    <p>Sets a base URL for all relative URLs in the document:</p>
+    <pre>&lt;base href="https://example.com/path/"&gt;</pre>
+    
+    <h3>&lt;link&gt; Element</h3>
+    <p>Links to external resources like stylesheets:</p>
+    <pre>
+&lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;link rel="icon" href="favicon.ico"&gt;
+&lt;link rel="canonical" href="https://example.com/page"&gt;
+    </pre>
+    
+    <h3>&lt;style&gt; Element</h3>
+    <p>Contains internal CSS styles:</p>
+    <pre>
+&lt;style&gt;
+    body { font-family: Arial, sans-serif; }
+    h1 { color: blue; }
+&lt;/style&gt;
+    </pre>
+    
+    <h3>&lt;script&gt; Element</h3>
+    <p>Links to or contains JavaScript code:</p>
+    <pre>
+&lt;script src="script.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+    console.log("Hello, World!");
+&lt;/script&gt;
+    </pre>
+    
+    <h2>Meta Tags for SEO and Social Media</h2>
+    
+    <h3>Open Graph Tags (Facebook)</h3>
+    <pre>
+&lt;meta property="og:title" content="Page Title"&gt;
+&lt;meta property="og:description" content="Page description"&gt;
+&lt;meta property="og:image" content="image-url.jpg"&gt;
+&lt;meta property="og:url" content="https://example.com"&gt;
+    </pre>
+    
+    <h3>Twitter Card Tags</h3>
+    <pre>
+&lt;meta name="twitter:card" content="summary"&gt;
+&lt;meta name="twitter:title" content="Page Title"&gt;
+&lt;meta name="twitter:description" content="Page description"&gt;
+&lt;meta name="twitter:image" content="image-url.jpg"&gt;
+    </pre>
+    
+    <h2>Document Validation</h2>
+    
+    <p>A properly structured HTML document should:</p>
+    <ol>
+        <li>Start with &lt;!DOCTYPE html&gt;</li>
+        <li>Have an &lt;html&gt; element with lang attribute</li>
+        <li>Contain exactly one &lt;head&gt; and one &lt;body&gt; element</li>
+        <li>Include a &lt;title&gt; element in the head</li>
+        <li>Have proper character encoding specified</li>
+        <li>Use valid HTML syntax throughout</li>
+    </ol>
+    
+    <h2>Common Structure Mistakes</h2>
+    
+    <ul>
+        <li><strong>Missing DOCTYPE:</strong> Can cause browsers to render in quirks mode</li>
+        <li><strong>No character encoding:</strong> May cause character display issues</li>
+        <li><strong>Missing title:</strong> Required for valid HTML</li>
+        <li><strong>Content in head:</strong> Only metadata should go in the head</li>
+        <li><strong>Multiple head/body elements:</strong> Each document should have exactly one of each</li>
+    </ul>
+    
+    <h2>HTML5 Document Structure Template</h2>
+    
+    <p>Use this template as a starting point for new HTML documents:</p>
+    
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;meta name="description" content=""&gt;
+    &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    
+    <h2>Accessibility Considerations</h2>
+    
+    <ul>
+        <li>Always include the <code>lang</code> attribute on the html element</li>
+        <li>Provide meaningful page titles</li>
+        <li>Use proper character encoding (UTF-8)</li>
+        <li>Include descriptive meta descriptions</li>
+        <li>Ensure the document has a logical structure</li>
+    </ul>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="text-elements.html">Text Elements</a> to understand how to structure and format text content.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="html-basics.html">← Previous: HTML Basics</a> | <a href="text-elements.html">Next: Text Elements →</a></p>
+    
+</body>
+</html>

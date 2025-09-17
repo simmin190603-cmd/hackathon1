@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Attributes - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>HTML Global Attributes</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="semantic-html.html">← Previous: Semantic HTML</a></p>
+    
+    <h2>Introduction to Global Attributes</h2>
+    
+    <p>Global attributes are attributes that can be used with any HTML element. They provide common functionality like identification, styling, accessibility, and interaction across all HTML elements.</p>
+    
+    <h2>Essential Global Attributes</h2>
+    
+    <h3>The id Attribute</h3>
+    
+    <p>The <code>id</code> attribute provides a unique identifier for an element within the document.</p>
+    
+    <p id="unique-paragraph">This paragraph has a unique ID.</p>
+    <p>You can link to it: <a href="#unique-paragraph">Jump to unique paragraph</a></p>
+    
+    <pre>
+&lt;p id="unique-paragraph"&gt;This paragraph has a unique ID.&lt;/p&gt;
+&lt;a href="#unique-paragraph"&gt;Jump to paragraph&lt;/a&gt;
+    </pre>
+    
+    <h4>ID Rules and Best Practices</h4>
+    <ul>
+        <li>Must be unique within the document</li>
+        <li>Should start with a letter</li>
+        <li>Can contain letters, numbers, hyphens, and underscores</li>
+        <li>Case-sensitive</li>
+        <li>Use descriptive names</li>
+    </ul>
+    
+    <h3>The class Attribute</h3>
+    
+    <p>The <code>class</code> attribute specifies one or more class names for styling or JavaScript targeting.</p>
+    
+    <p class="highlighted important">This paragraph has multiple classes.</p>
+    <p class="highlighted">This paragraph has one class.</p>
+    
+    <pre>
+&lt;p class="highlighted important"&gt;Multiple classes&lt;/p&gt;
+&lt;p class="highlighted"&gt;Single class&lt;/p&gt;
+    </pre>
+    
+    <h4>Class Best Practices</h4>
+    <ul>
+        <li>Use descriptive names that indicate purpose</li>
+        <li>Separate multiple classes with spaces</li>
+        <li>Use lowercase with hyphens for readability</li>
+        <li>Keep class names semantic, not presentational</li>
+    </ul>
+    
+    <h3>The style Attribute</h3>
+    
+    <p>The <code>style</code> attribute applies inline CSS styling to an element.</p>
+    
+    <p style="color: blue; font-weight: bold;">This text is blue and bold.</p>
+    <p style="background-color: yellow; padding: 10px;">This has a yellow background with padding.</p>
+    
+    <pre>
+&lt;p style="color: blue; font-weight: bold;"&gt;Blue and bold text&lt;/p&gt;
+&lt;p style="background-color: yellow; padding: 10px;"&gt;Yellow background&lt;/p&gt;
+    </pre>
+    
+    <p><strong>Note:</strong> While the style attribute works, external CSS is usually preferred for maintainability.</p>
+    
+    <h3>The title Attribute</h3>
+    
+    <p>The <code>title</code> attribute provides additional information that appears as a tooltip on hover.</p>
+    
+    <p title="This is additional information about the paragraph">Hover over this paragraph to see the tooltip.</p>
+    <button title="Click to submit the form">Submit</button>
+    
+    <pre>
+&lt;p title="This is a tooltip"&gt;Hover for more info&lt;/p&gt;
+&lt;button title="Click to submit"&gt;Submit&lt;/button&gt;
+    </pre>
+    
+    <h2>Language and Direction Attributes</h2>
+    
+    <h3>The lang Attribute</h3>
+    
+    <p>The <code>lang</code> attribute specifies the language of the element's content.</p>
+    
+    <p lang="en">This is English text.</p>
+    <p lang="es">Este es texto en español.</p>
+    <p lang="fr">Ceci est du texte français.</p>
+    
+    <pre>
+&lt;p lang="en"&gt;English text&lt;/p&gt;
+&lt;p lang="es"&gt;Spanish text&lt;/p&gt;
+&lt;p lang="fr"&gt;French text&lt;/p&gt;
+    </pre>
+    
+    <h3>The dir Attribute</h3>
+    
+    <p>The <code>dir</code> attribute specifies the text direction.</p>
+    
+    <p dir="ltr">Left-to-right text (default)</p>
+    <p dir="rtl">Right-to-left text (العربية)</p>
+    
+    <pre>
+&lt;p dir="ltr"&gt;Left-to-right text&lt;/p&gt;
+&lt;p dir="rtl"&gt;Right-to-left text&lt;/p&gt;
+    </pre>
+    
+    <h2>Accessibility Attributes</h2>
+    
+    <h3>The tabindex Attribute</h3>
+    
+    <p>The <code>tabindex</code> attribute controls keyboard navigation order.</p>
+    
+    <p>Normal tab order:</p>
+    <input type="text" placeholder="First (tabindex not set)">
+    <input type="text" placeholder="Second (tabindex not set)">
+    
+    <p>Custom tab order:</p>
+    <input type="text" tabindex="2" placeholder="Second (tabindex=2)">
+    <input type="text" tabindex="1" placeholder="First (tabindex=1)">
+    <input type="text" tabindex="3" placeholder="Third (tabindex=3)">
+    
+    <pre>
+&lt;input type="text" tabindex="2" placeholder="Second"&gt;
+&lt;input type="text" tabindex="1" placeholder="First"&gt;
+&lt;input type="text" tabindex="3" placeholder="Third"&gt;
+    </pre>
+    
+    <h4>Tabindex Values</h4>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Value</th>
+                <th>Behavior</th>
+                <th>Use Case</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Positive number</td>
+                <td>Custom tab order</td>
+                <td>When you need specific focus order</td>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>Normal tab order, focusable</td>
+                <td>Make non-interactive elements focusable</td>
+            </tr>
+            <tr>
+                <td>-1</td>
+                <td>Focusable by script only</td>
+                <td>Programmatic focus, skip in tab order</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>The accesskey Attribute</h3>
+    
+    <p>The <code>accesskey</code> attribute provides keyboard shortcuts.</p>
+    
+    <button accesskey="s">Save (Alt+S)</button>
+    <button accesskey="c">Cancel (Alt+C)</button>
+    
+    <pre>
+&lt;button accesskey="s"&gt;Save (Alt+S)&lt;/button&gt;
+&lt;button accesskey="c"&gt;Cancel (Alt+C)&lt;/button&gt;
+    </pre>
+    
+    <p><strong>Note:</strong> Access key combinations vary by browser and operating system.</p>
+    
+    <h2>Interactive Attributes</h2>
+    
+    <h3>The contenteditable Attribute</h3>
+    
+    <p>The <code>contenteditable</code> attribute makes elements editable.</p>
+    
+    <p contenteditable="true">This paragraph is editable. Click and try typing!</p>
+    <div contenteditable="true" style="border: 1px solid #ccc; padding: 10px; min-height: 50px;">
+        This div is also editable. You can modify this text.
+    </div>
+    
+    <pre>
+&lt;p contenteditable="true"&gt;Editable paragraph&lt;/p&gt;
+&lt;div contenteditable="true"&gt;Editable div&lt;/div&gt;
+    </pre>
+    
+    <h3>The draggable Attribute</h3>
+    
+    <p>The <code>draggable</code> attribute makes elements draggable.</p>
+    
+    <p draggable="true" style="border: 1px solid #999; padding: 10px; width: 200px;">This paragraph is draggable. Try dragging it!</p>
+    <img src="https://via.placeholder.com/100x100" alt="Draggable image" draggable="true">
+    
+    <pre>
+&lt;p draggable="true"&gt;Draggable paragraph&lt;/p&gt;
+&lt;img src="image.jpg" alt="Draggable image" draggable="true"&gt;
+    </pre>
+    
+    <h3>The hidden Attribute</h3>
+    
+    <p>The <code>hidden</code> attribute hides elements from display.</p>
+    
+    <p>This paragraph is visible.</p>
+    <p hidden>This paragraph is hidden and won't be displayed.</p>
+    <p>This paragraph is also visible.</p>
+    
+    <pre>
+&lt;p&gt;Visible paragraph&lt;/p&gt;
+&lt;p hidden&gt;Hidden paragraph&lt;/p&gt;
+&lt;p&gt;Another visible paragraph&lt;/p&gt;
+    </pre>
+    
+    <h2>Data Attributes</h2>
+    
+    <h3>Custom Data Attributes (data-*)</h3>
+    
+    <p>Custom data attributes allow you to store extra information on elements.</p>
+    
+    <div data-user-id="12345" data-role="admin" data-last-login="2025-09-18">
+        User information stored in data attributes
+    </div>
+    
+    <button data-action="delete" data-confirm="Are you sure?">Delete Item</button>
+    
+    <pre>
+&lt;div data-user-id="12345" data-role="admin" data-last-login="2025-09-18"&gt;
+    User info
+&lt;/div&gt;
+
+&lt;button data-action="delete" data-confirm="Are you sure?"&gt;Delete&lt;/button&gt;
+    </pre>
+    
+    <h4>Data Attribute Guidelines</h4>
+    <ul>
+        <li>Always start with "data-"</li>
+        <li>Use lowercase with hyphens</li>
+        <li>Store simple string values</li>
+        <li>Accessible via JavaScript dataset API</li>
+        <li>Can be styled with CSS attribute selectors</li>
+    </ul>
+    
+    <h2>Spelling and Input Attributes</h2>
+    
+    <h3>The spellcheck Attribute</h3>
+    
+    <p>The <code>spellcheck</code> attribute controls spell checking.</p>
+    
+    <textarea spellcheck="true" placeholder="Spell checking enabled">Teh quick brown fox jumps over teh lazy dog.</textarea>
+    <textarea spellcheck="false" placeholder="Spell checking disabled">Teh quick brown fox jumps over teh lazy dog.</textarea>
+    
+    <pre>
+&lt;textarea spellcheck="true"&gt;Text with spell check&lt;/textarea&gt;
+&lt;textarea spellcheck="false"&gt;Text without spell check&lt;/textarea&gt;
+    </pre>
+    
+    <h3>The translate Attribute</h3>
+    
+    <p>The <code>translate</code> attribute indicates whether content should be translated.</p>
+    
+    <p translate="yes">This text should be translated.</p>
+    <p translate="no">This text should not be translated: <code>JavaScript</code></p>
+    
+    <pre>
+&lt;p translate="yes"&gt;Translate this text&lt;/p&gt;
+&lt;p translate="no"&gt;Don't translate: &lt;code&gt;JavaScript&lt;/code&gt;&lt;/p&gt;
+    </pre>
+    
+    <h2>ARIA Attributes for Accessibility</h2>
+    
+    <h3>Common ARIA Attributes</h3>
+    
+    <button aria-label="Close dialog">×</button>
+    <input type="text" aria-describedby="help-text">
+    <div id="help-text">Enter your full name</div>
+    
+    <div role="alert" aria-live="polite">Status updates appear here</div>
+    
+    <pre>
+&lt;button aria-label="Close dialog"&gt;×&lt;/button&gt;
+&lt;input type="text" aria-describedby="help-text"&gt;
+&lt;div id="help-text"&gt;Enter your full name&lt;/div&gt;
+&lt;div role="alert" aria-live="polite"&gt;Status updates&lt;/div&gt;
+    </pre>
+    
+    <h3>ARIA Attribute Types</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Purpose</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>aria-label</td>
+                <td>Accessible name</td>
+                <td>aria-label="Menu"</td>
+            </tr>
+            <tr>
+                <td>aria-describedby</td>
+                <td>Additional description</td>
+                <td>aria-describedby="help"</td>
+            </tr>
+            <tr>
+                <td>aria-hidden</td>
+                <td>Hide from screen readers</td>
+                <td>aria-hidden="true"</td>
+            </tr>
+            <tr>
+                <td>aria-expanded</td>
+                <td>Collapsed/expanded state</td>
+                <td>aria-expanded="false"</td>
+            </tr>
+            <tr>
+                <td>aria-live</td>
+                <td>Live region updates</td>
+                <td>aria-live="polite"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Complete Example</h2>
+    
+    <p>Here's an example using multiple global attributes:</p>
+    
+    <article id="article-1" 
+             class="featured-article highlight" 
+             lang="en" 
+             data-category="technology" 
+             data-published="2025-09-18"
+             title="Click to read the full article">
+        
+        <header>
+            <h2>Understanding Global Attributes</h2>
+            <p>Published on <time datetime="2025-09-18">September 18, 2025</time></p>
+        </header>
+        
+        <p contenteditable="false" spellcheck="true">
+            Global attributes provide essential functionality across all HTML elements.
+        </p>
+        
+        <button accesskey="r" 
+                aria-label="Read more about global attributes"
+                data-action="expand"
+                tabindex="1">
+            Read More (Alt+R)
+        </button>
+        
+        <div hidden id="extra-content">
+            <p>This content is initially hidden but can be shown with JavaScript.</p>
+        </div>
+    </article>
+    
+    <pre>
+&lt;article id="article-1" 
+         class="featured-article highlight" 
+         lang="en" 
+         data-category="technology" 
+         data-published="2025-09-18"
+         title="Click to read the full article"&gt;
+    
+    &lt;h2&gt;Understanding Global Attributes&lt;/h2&gt;
+    
+    &lt;p contenteditable="false" spellcheck="true"&gt;
+        Global attributes provide essential functionality.
+    &lt;/p&gt;
+    
+    &lt;button accesskey="r" 
+            aria-label="Read more"
+            data-action="expand"
+            tabindex="1"&gt;
+        Read More (Alt+R)
+    &lt;/button&gt;
+    
+    &lt;div hidden id="extra-content"&gt;
+        &lt;p&gt;Hidden content&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/article&gt;
+    </pre>
+    
+    <h2>Global Attributes Reference</h2>
+    
+    <table border="1">
+        <caption>Complete Global Attributes Reference</caption>
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Purpose</th>
+                <th>Values</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>id</td>
+                <td>Unique identifier</td>
+                <td>String</td>
+                <td>id="main-header"</td>
+            </tr>
+            <tr>
+                <td>class</td>
+                <td>CSS class names</td>
+                <td>Space-separated strings</td>
+                <td>class="nav active"</td>
+            </tr>
+            <tr>
+                <td>style</td>
+                <td>Inline CSS styles</td>
+                <td>CSS declarations</td>
+                <td>style="color: red;"</td>
+            </tr>
+            <tr>
+                <td>title</td>
+                <td>Tooltip text</td>
+                <td>String</td>
+                <td>title="Click here"</td>
+            </tr>
+            <tr>
+                <td>lang</td>
+                <td>Language code</td>
+                <td>Language tag</td>
+                <td>lang="en-US"</td>
+            </tr>
+            <tr>
+                <td>dir</td>
+                <td>Text direction</td>
+                <td>ltr, rtl, auto</td>
+                <td>dir="rtl"</td>
+            </tr>
+            <tr>
+                <td>accesskey</td>
+                <td>Keyboard shortcut</td>
+                <td>Single character</td>
+                <td>accesskey="s"</td>
+            </tr>
+            <tr>
+                <td>tabindex</td>
+                <td>Tab order</td>
+                <td>Integer</td>
+                <td>tabindex="1"</td>
+            </tr>
+            <tr>
+                <td>contenteditable</td>
+                <td>Editable content</td>
+                <td>true, false</td>
+                <td>contenteditable="true"</td>
+            </tr>
+            <tr>
+                <td>draggable</td>
+                <td>Drag and drop</td>
+                <td>true, false, auto</td>
+                <td>draggable="true"</td>
+            </tr>
+            <tr>
+                <td>hidden</td>
+                <td>Hide element</td>
+                <td>Boolean</td>
+                <td>hidden</td>
+            </tr>
+            <tr>
+                <td>spellcheck</td>
+                <td>Spell checking</td>
+                <td>true, false</td>
+                <td>spellcheck="false"</td>
+            </tr>
+            <tr>
+                <td>translate</td>
+                <td>Translation hint</td>
+                <td>yes, no</td>
+                <td>translate="no"</td>
+            </tr>
+            <tr>
+                <td>data-*</td>
+                <td>Custom data</td>
+                <td>String</td>
+                <td>data-id="123"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Best Practices for Global Attributes</h2>
+    
+    <ol>
+        <li><strong>Use meaningful IDs and classes:</strong> Choose descriptive names that indicate purpose</li>
+        <li><strong>Avoid inline styles:</strong> Use external CSS for maintainability</li>
+        <li><strong>Provide helpful titles:</strong> Use title attributes to give additional context</li>
+        <li><strong>Consider accessibility:</strong> Use ARIA attributes and proper tabindex values</li>
+        <li><strong>Use data attributes for custom data:</strong> Store application-specific information</li>
+        <li><strong>Specify language appropriately:</strong> Use lang attribute for multilingual content</li>
+        <li><strong>Test keyboard navigation:</strong> Ensure tabindex creates logical flow</li>
+        <li><strong>Validate attribute usage:</strong> Check that attributes are used correctly</li>
+    </ol>
+    
+    <h2>Common Pitfalls</h2>
+    
+    <ul>
+        <li>Using duplicate IDs (must be unique)</li>
+        <li>Overusing inline styles instead of CSS</li>
+        <li>Creating poor keyboard navigation with tabindex</li>
+        <li>Not providing accessible names for interactive elements</li>
+        <li>Forgetting to specify language for content</li>
+        <li>Using inappropriate ARIA attributes</li>
+    </ul>
+    
+    <h2>Testing Global Attributes</h2>
+    
+    <p>To test your use of global attributes:</p>
+    
+    <ul>
+        <li><strong>Validate HTML:</strong> Use W3C validator to check syntax</li>
+        <li><strong>Test keyboard navigation:</strong> Tab through your page</li>
+        <li><strong>Use screen readers:</strong> Test with accessibility tools</li>
+        <li><strong>Check tooltips:</strong> Hover over elements with title attributes</li>
+        <li><strong>Inspect in DevTools:</strong> View attributes in browser developer tools</li>
+        <li><strong>Test accessibility:</strong> Use tools like axe or Lighthouse</li>
+    </ul>
+    
+    <hr>
+    
+    <p><strong>Congratulations!</strong> You've completed the HTML Learning Resource. You now have comprehensive knowledge of HTML elements, attributes, and best practices.</p>
+    
+    <p><strong>Next Steps:</strong></p>
+    <ul>
+        <li>Practice building complete HTML pages</li>
+        <li>Learn CSS for styling your HTML</li>
+        <li>Explore JavaScript for interactivity</li>
+        <li>Study web accessibility guidelines</li>
+        <li>Build real-world projects</li>
+    </ul>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="semantic-html.html">← Previous: Semantic HTML</a></p>
+    
+</body>
+</html>

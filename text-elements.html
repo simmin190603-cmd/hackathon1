@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Elements - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>Text Elements</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="document-structure.html">← Previous: Document Structure</a> | <a href="links-navigation.html">Next: Links and Navigation →</a></p>
+    
+    <h2>HTML Text Elements Overview</h2>
+    
+    <p>HTML provides various elements for structuring and formatting text content. These elements help organize information hierarchically and provide semantic meaning to different types of text.</p>
+    
+    <h2>Headings (h1-h6)</h2>
+    
+    <p>HTML provides six levels of headings, from h1 (most important) to h6 (least important).</p>
+    
+    <h3>Heading Examples</h3>
+    
+    <h1>This is an h1 heading</h1>
+    <h2>This is an h2 heading</h2>
+    <h3>This is an h3 heading</h3>
+    <h4>This is an h4 heading</h4>
+    <h5>This is an h5 heading</h5>
+    <h6>This is an h6 heading</h6>
+    
+    <h3>Heading Code Examples</h3>
+    <pre>
+&lt;h1&gt;Main Page Title&lt;/h1&gt;
+&lt;h2&gt;Section Heading&lt;/h2&gt;
+&lt;h3&gt;Subsection Heading&lt;/h3&gt;
+&lt;h4&gt;Sub-subsection Heading&lt;/h4&gt;
+&lt;h5&gt;Minor Heading&lt;/h5&gt;
+&lt;h6&gt;Smallest Heading&lt;/h6&gt;
+    </pre>
+    
+    <h3>Heading Best Practices</h3>
+    <ul>
+        <li>Use h1 for the main page title (usually only one per page)</li>
+        <li>Use headings hierarchically (don't skip levels)</li>
+        <li>Don't use headings just for styling - use them for structure</li>
+        <li>Keep headings concise and descriptive</li>
+    </ul>
+    
+    <h2>Paragraphs (p)</h2>
+    
+    <p>The paragraph element is used for blocks of text. Browsers automatically add space before and after paragraphs.</p>
+    
+    <p>This is a paragraph. It can contain multiple sentences and will wrap automatically based on the container width. Paragraphs are block-level elements.</p>
+    
+    <p>This is another paragraph. Notice how there's automatic spacing between paragraphs.</p>
+    
+    <h3>Paragraph Code Examples</h3>
+    <pre>
+&lt;p&gt;This is a simple paragraph.&lt;/p&gt;
+
+&lt;p&gt;This is another paragraph with more text. It can contain 
+multiple sentences and will display as a single block of text.&lt;/p&gt;
+
+&lt;p&gt;Paragraphs can contain &lt;strong&gt;bold text&lt;/strong&gt; and 
+&lt;em&gt;emphasized text&lt;/em&gt; as well as other inline elements.&lt;/p&gt;
+    </pre>
+    
+    <h2>Text Formatting Elements</h2>
+    
+    <h3>Bold Text</h3>
+    
+    <p><strong>&lt;strong&gt;</strong> - Indicates strong importance (semantic)</p>
+    <p><strong>This text has strong importance</strong></p>
+    
+    <p><strong>&lt;b&gt;</strong> - Bold text (presentational)</p>
+    <p><b>This text is bold</b></p>
+    
+    <h3>Italic Text</h3>
+    
+    <p><strong>&lt;em&gt;</strong> - Emphasized text (semantic)</p>
+    <p><em>This text is emphasized</em></p>
+    
+    <p><strong>&lt;i&gt;</strong> - Italic text (presentational)</p>
+    <p><i>This text is italic</i></p>
+    
+    <h3>Underlined Text</h3>
+    
+    <p><strong>&lt;u&gt;</strong> - Underlined text</p>
+    <p><u>This text is underlined</u></p>
+    
+    <h3>Other Text Formatting</h3>
+    
+    <p><strong>&lt;mark&gt;</strong> - Highlighted text</p>
+    <p>This is <mark>highlighted text</mark> in a paragraph.</p>
+    
+    <p><strong>&lt;small&gt;</strong> - Smaller text</p>
+    <p>This is normal text and <small>this is smaller text</small>.</p>
+    
+    <p><strong>&lt;del&gt;</strong> - Deleted text</p>
+    <p>This text is <del>deleted</del> or struck through.</p>
+    
+    <p><strong>&lt;ins&gt;</strong> - Inserted text</p>
+    <p>This text is <ins>inserted</ins> or added.</p>
+    
+    <p><strong>&lt;sub&gt;</strong> - Subscript text</p>
+    <p>Water is H<sub>2</sub>O.</p>
+    
+    <p><strong>&lt;sup&gt;</strong> - Superscript text</p>
+    <p>E = mc<sup>2</sup></p>
+    
+    <h3>Code and Technical Text</h3>
+    
+    <p><strong>&lt;code&gt;</strong> - Inline code</p>
+    <p>Use the <code>console.log()</code> function to output to the console.</p>
+    
+    <p><strong>&lt;kbd&gt;</strong> - Keyboard input</p>
+    <p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy.</p>
+    
+    <p><strong>&lt;samp&gt;</strong> - Sample output</p>
+    <p>The program output was: <samp>Hello, World!</samp></p>
+    
+    <p><strong>&lt;var&gt;</strong> - Variables</p>
+    <p>The variable <var>x</var> represents the unknown value.</p>
+    
+    <h2>Line Breaks and Horizontal Rules</h2>
+    
+    <h3>Line Breaks (&lt;br&gt;)</h3>
+    
+    <p>Use &lt;br&gt; to create line breaks within text:</p>
+    
+    <p>This is the first line.<br>
+    This is the second line.<br>
+    This is the third line.</p>
+    
+    <pre>
+&lt;p&gt;First line.&lt;br&gt;
+Second line.&lt;br&gt;
+Third line.&lt;/p&gt;
+    </pre>
+    
+    <h3>Horizontal Rules (&lt;hr&gt;)</h3>
+    
+    <p>Use &lt;hr&gt; to create thematic breaks or dividers:</p>
+    
+    <p>This is content above the divider.</p>
+    <hr>
+    <p>This is content below the divider.</p>
+    
+    <pre>
+&lt;p&gt;Content above&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Content below&lt;/p&gt;
+    </pre>
+    
+    <h2>Preformatted Text</h2>
+    
+    <h3>&lt;pre&gt; Element</h3>
+    
+    <p>The &lt;pre&gt; element preserves whitespace and line breaks:</p>
+    
+    <pre>
+This    text     preserves
+    all    whitespace
+        and line breaks
+exactly as    typed.
+    </pre>
+    
+    <p>Code example using &lt;pre&gt;:</p>
+    
+    <pre>
+function greet(name) {
+    console.log("Hello, " + name + "!");
+}
+
+greet("World");
+    </pre>
+    
+    <h2>Quotations</h2>
+    
+    <h3>Block Quotes (&lt;blockquote&gt;)</h3>
+    
+    <p>Use &lt;blockquote&gt; for longer quotations:</p>
+    
+    <blockquote>
+        <p>The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.</p>
+    </blockquote>
+    
+    <p>With citation:</p>
+    
+    <blockquote cite="https://example.com">
+        <p>Stay hungry, stay foolish.</p>
+        <footer>— Steve Jobs</footer>
+    </blockquote>
+    
+    <h3>Inline Quotes (&lt;q&gt;)</h3>
+    
+    <p>Use &lt;q&gt; for short inline quotations: <q>To be or not to be</q> is a famous quote.</p>
+    
+    <h3>Citations (&lt;cite&gt;)</h3>
+    
+    <p>Use &lt;cite&gt; to reference creative works:</p>
+    <p>I just read <cite>The Great Gatsby</cite> by F. Scott Fitzgerald.</p>
+    
+    <h2>Address and Contact Information</h2>
+    
+    <p>Use &lt;address&gt; for contact information:</p>
+    
+    <address>
+        John Doe<br>
+        123 Main Street<br>
+        Anytown, USA 12345<br>
+        <a href="mailto:john@example.com">john@example.com</a>
+    </address>
+    
+    <h2>Abbreviations and Definitions</h2>
+    
+    <h3>Abbreviations (&lt;abbr&gt;)</h3>
+    
+    <p>The <abbr title="HyperText Markup Language">HTML</abbr> standard is maintained by the <abbr title="World Wide Web Consortium">W3C</abbr>.</p>
+    
+    <h3>Definitions (&lt;dfn&gt;)</h3>
+    
+    <p>A <dfn>variable</dfn> is a named storage location in computer memory.</p>
+    
+    <h2>Time and Dates</h2>
+    
+    <p>Use &lt;time&gt; for dates and times:</p>
+    
+    <p>The meeting is scheduled for <time datetime="2025-09-18T14:00">September 18, 2025 at 2:00 PM</time>.</p>
+    
+    <p>I was born on <time datetime="1990-05-15">May 15, 1990</time>.</p>
+    
+    <h2>Complete Text Example</h2>
+    
+    <p>Here's a comprehensive example showing various text elements:</p>
+    
+    <pre>
+&lt;article&gt;
+    &lt;h1&gt;Web Development Fundamentals&lt;/h1&gt;
+    
+    &lt;p&gt;Web development involves creating websites and web applications using 
+    various technologies. The three core technologies are:&lt;/p&gt;
+    
+    &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;HTML&lt;/strong&gt; - Structure and content&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;CSS&lt;/strong&gt; - Styling and layout&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;JavaScript&lt;/strong&gt; - Interactivity and behavior&lt;/li&gt;
+    &lt;/ul&gt;
+    
+    &lt;h2&gt;Getting Started&lt;/h2&gt;
+    
+    &lt;p&gt;To begin learning web development, you'll need a &lt;em&gt;text editor&lt;/em&gt; 
+    and a &lt;em&gt;web browser&lt;/em&gt;. Popular text editors include 
+    &lt;code&gt;Visual Studio Code&lt;/code&gt; and &lt;code&gt;Sublime Text&lt;/code&gt;.&lt;/p&gt;
+    
+    &lt;blockquote&gt;
+        &lt;p&gt;The best way to learn is by doing. Start building projects 
+        from day one.&lt;/p&gt;
+    &lt;/blockquote&gt;
+    
+    &lt;p&gt;&lt;small&gt;Last updated: &lt;time datetime="2025-09-18"&gt;September 18, 2025&lt;/time&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;/article&gt;
+    </pre>
+    
+    <h2>Accessibility Considerations</h2>
+    
+    <ul>
+        <li>Use headings hierarchically for proper document structure</li>
+        <li>Use semantic elements (&lt;strong&gt;, &lt;em&gt;) instead of presentational ones when meaning is important</li>
+        <li>Provide title attributes for abbreviations</li>
+        <li>Use proper datetime attributes with time elements</li>
+        <li>Don't use line breaks for spacing - use CSS instead</li>
+    </ul>
+    
+    <h2>Best Practices</h2>
+    
+    <ol>
+        <li><strong>Use semantic elements:</strong> Choose elements based on meaning, not appearance</li>
+        <li><strong>Structure with headings:</strong> Create a logical heading hierarchy</li>
+        <li><strong>Keep paragraphs focused:</strong> One main idea per paragraph</li>
+        <li><strong>Use appropriate formatting:</strong> Don't overuse bold or italic text</li>
+        <li><strong>Provide context:</strong> Use title attributes and citations where helpful</li>
+    </ol>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="links-navigation.html">Links and Navigation</a> to understand how to connect pages and create navigation.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="document-structure.html">← Previous: Document Structure</a> | <a href="links-navigation.html">Next: Links and Navigation →</a></p>
+    
+</body>
+</html>

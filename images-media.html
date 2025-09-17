@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images and Media - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>Images and Media</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="lists.html">← Previous: Lists</a> | <a href="tables.html">Next: Tables →</a></p>
+    
+    <h2>Introduction to HTML Media</h2>
+    
+    <p>HTML provides several elements for embedding multimedia content including images, audio, and video. These elements make web pages more engaging and informative.</p>
+    
+    <h2>The Image Element (&lt;img&gt;)</h2>
+    
+    <p>The &lt;img&gt; element embeds images in web pages. It's a self-closing tag that doesn't need a closing tag.</p>
+    
+    <h3>Basic Image Syntax</h3>
+    <pre>&lt;img src="image.jpg" alt="Description of image"&gt;</pre>
+    
+    <h3>Essential Image Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Required</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>src</td>
+                <td>Image source URL or path</td>
+                <td>Yes</td>
+                <td>src="photo.jpg"</td>
+            </tr>
+            <tr>
+                <td>alt</td>
+                <td>Alternative text for accessibility</td>
+                <td>Yes</td>
+                <td>alt="Beautiful sunset"</td>
+            </tr>
+            <tr>
+                <td>width</td>
+                <td>Image width in pixels</td>
+                <td>No</td>
+                <td>width="300"</td>
+            </tr>
+            <tr>
+                <td>height</td>
+                <td>Image height in pixels</td>
+                <td>No</td>
+                <td>height="200"</td>
+            </tr>
+            <tr>
+                <td>title</td>
+                <td>Tooltip text on hover</td>
+                <td>No</td>
+                <td>title="Hover text"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Image Examples</h3>
+    
+    <p>Basic image with alt text:</p>
+    <img src="https://via.placeholder.com/300x200/0066cc/ffffff?text=Sample+Image" alt="Sample placeholder image" width="300" height="200">
+    
+    <pre>&lt;img src="photo.jpg" alt="Sample placeholder image" width="300" height="200"&gt;</pre>
+    
+    <p>Image with title attribute (hover to see tooltip):</p>
+    <img src="https://via.placeholder.com/150x100/cc6600/ffffff?text=Hover+Me" alt="Image with tooltip" title="This is a tooltip!" width="150" height="100">
+    
+    <pre>&lt;img src="image.jpg" alt="Image with tooltip" title="This is a tooltip!"&gt;</pre>
+    
+    <h3>Image Formats</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Format</th>
+                <th>Extension</th>
+                <th>Best For</th>
+                <th>Transparency</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>JPEG</td>
+                <td>.jpg, .jpeg</td>
+                <td>Photographs, complex images</td>
+                <td>No</td>
+            </tr>
+            <tr>
+                <td>PNG</td>
+                <td>.png</td>
+                <td>Graphics, logos, screenshots</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>GIF</td>
+                <td>.gif</td>
+                <td>Simple animations, simple graphics</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>SVG</td>
+                <td>.svg</td>
+                <td>Vector graphics, icons</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>WebP</td>
+                <td>.webp</td>
+                <td>Modern format, smaller file sizes</td>
+                <td>Yes</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Responsive Images</h3>
+    
+    <p>Using percentage width for responsive design:</p>
+    <img src="https://via.placeholder.com/600x300/009900/ffffff?text=Responsive+Image" alt="Responsive image example" style="width: 100%; max-width: 600px; height: auto;">
+    
+    <pre>&lt;img src="image.jpg" alt="Responsive image" style="width: 100%; max-width: 600px; height: auto;"&gt;</pre>
+    
+    <h2>Figure and Figcaption</h2>
+    
+    <p>Use &lt;figure&gt; and &lt;figcaption&gt; to group images with captions:</p>
+    
+    <figure>
+        <img src="https://via.placeholder.com/400x250/6600cc/ffffff?text=Chart+Example" alt="Sales data visualization" width="400" height="250">
+        <figcaption>Figure 1: Monthly sales data for 2025</figcaption>
+    </figure>
+    
+    <pre>
+&lt;figure&gt;
+    &lt;img src="chart.jpg" alt="Sales data visualization"&gt;
+    &lt;figcaption&gt;Figure 1: Monthly sales data for 2025&lt;/figcaption&gt;
+&lt;/figure&gt;
+    </pre>
+    
+    <h2>The Audio Element (&lt;audio&gt;)</h2>
+    
+    <p>The &lt;audio&gt; element embeds audio content in web pages.</p>
+    
+    <h3>Basic Audio Syntax</h3>
+    
+    <audio controls>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav">
+        <source src="audio-file.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <pre>
+&lt;audio controls&gt;
+    &lt;source src="audio-file.mp3" type="audio/mpeg"&gt;
+    &lt;source src="audio-file.ogg" type="audio/ogg"&gt;
+    Your browser does not support the audio element.
+&lt;/audio&gt;
+    </pre>
+    
+    <h3>Audio Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>controls</td>
+                <td>Shows audio controls (play, pause, volume)</td>
+                <td>controls</td>
+            </tr>
+            <tr>
+                <td>autoplay</td>
+                <td>Starts playing automatically (often blocked by browsers)</td>
+                <td>autoplay</td>
+            </tr>
+            <tr>
+                <td>loop</td>
+                <td>Repeats the audio when it ends</td>
+                <td>loop</td>
+            </tr>
+            <tr>
+                <td>muted</td>
+                <td>Starts muted</td>
+                <td>muted</td>
+            </tr>
+            <tr>
+                <td>preload</td>
+                <td>How much to preload (none, metadata, auto)</td>
+                <td>preload="metadata"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Audio with Multiple Sources</h3>
+    
+    <audio controls preload="metadata">
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        <source src="sample-audio.ogg" type="audio/ogg">
+        <source src="sample-audio.wav" type="audio/wav">
+        <p>Your browser doesn't support HTML5 audio. <a href="sample-audio.mp3">Download the audio file</a>.</p>
+    </audio>
+    
+    <pre>
+&lt;audio controls preload="metadata"&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    &lt;source src="audio.ogg" type="audio/ogg"&gt;
+    &lt;source src="audio.wav" type="audio/wav"&gt;
+    &lt;p&gt;Your browser doesn't support HTML5 audio. &lt;a href="audio.mp3"&gt;Download the audio&lt;/a&gt;.&lt;/p&gt;
+&lt;/audio&gt;
+    </pre>
+    
+    <h3>Audio Formats</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Format</th>
+                <th>MIME Type</th>
+                <th>Browser Support</th>
+                <th>Quality</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>MP3</td>
+                <td>audio/mpeg</td>
+                <td>Excellent</td>
+                <td>Good compression</td>
+            </tr>
+            <tr>
+                <td>OGG</td>
+                <td>audio/ogg</td>
+                <td>Good (not Safari)</td>
+                <td>Good compression</td>
+            </tr>
+            <tr>
+                <td>WAV</td>
+                <td>audio/wav</td>
+                <td>Good</td>
+                <td>Uncompressed, large files</td>
+            </tr>
+            <tr>
+                <td>AAC</td>
+                <td>audio/aac</td>
+                <td>Good</td>
+                <td>Good compression</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>The Video Element (&lt;video&gt;)</h2>
+    
+    <p>The &lt;video&gt; element embeds video content in web pages.</p>
+    
+    <h3>Basic Video Syntax</h3>
+    
+    <video width="400" height="300" controls>
+        <source src="sample-video.mp4" type="video/mp4">
+        <source src="sample-video.webm" type="video/webm">
+        <source src="sample-video.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+    </video>
+    
+    <pre>
+&lt;video width="400" height="300" controls&gt;
+    &lt;source src="movie.mp4" type="video/mp4"&gt;
+    &lt;source src="movie.webm" type="video/webm"&gt;
+    &lt;source src="movie.ogg" type="video/ogg"&gt;
+    Your browser does not support the video tag.
+&lt;/video&gt;
+    </pre>
+    
+    <h3>Video Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>controls</td>
+                <td>Shows video controls</td>
+                <td>controls</td>
+            </tr>
+            <tr>
+                <td>width</td>
+                <td>Video width in pixels</td>
+                <td>width="640"</td>
+            </tr>
+            <tr>
+                <td>height</td>
+                <td>Video height in pixels</td>
+                <td>height="480"</td>
+            </tr>
+            <tr>
+                <td>poster</td>
+                <td>Image shown before video plays</td>
+                <td>poster="thumbnail.jpg"</td>
+            </tr>
+            <tr>
+                <td>autoplay</td>
+                <td>Starts playing automatically</td>
+                <td>autoplay</td>
+            </tr>
+            <tr>
+                <td>loop</td>
+                <td>Repeats when finished</td>
+                <td>loop</td>
+            </tr>
+            <tr>
+                <td>muted</td>
+                <td>Starts muted</td>
+                <td>muted</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Video with Poster Image</h3>
+    
+    <video width="400" height="225" controls poster="https://via.placeholder.com/400x225/330066/ffffff?text=Video+Thumbnail">
+        <source src="demo-video.mp4" type="video/mp4">
+        <source src="demo-video.webm" type="video/webm">
+        <p>Your browser doesn't support HTML5 video. <a href="demo-video.mp4">Download the video</a>.</p>
+    </video>
+    
+    <pre>
+&lt;video width="400" height="225" controls poster="thumbnail.jpg"&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    &lt;source src="video.webm" type="video/webm"&gt;
+    &lt;p&gt;Your browser doesn't support HTML5 video.&lt;/p&gt;
+&lt;/video&gt;
+    </pre>
+    
+    <h3>Video Formats</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Format</th>
+                <th>MIME Type</th>
+                <th>Browser Support</th>
+                <th>Quality/Compression</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>MP4</td>
+                <td>video/mp4</td>
+                <td>Excellent</td>
+                <td>Good quality, widely supported</td>
+            </tr>
+            <tr>
+                <td>WebM</td>
+                <td>video/webm</td>
+                <td>Good (not Safari)</td>
+                <td>Open source, good compression</td>
+            </tr>
+            <tr>
+                <td>OGG</td>
+                <td>video/ogg</td>
+                <td>Limited</td>
+                <td>Open source</td>
+            </tr>
+            <tr>
+                <td>AVI</td>
+                <td>video/avi</td>
+                <td>Limited</td>
+                <td>Older format</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>The Source Element (&lt;source&gt;)</h2>
+    
+    <p>The &lt;source&gt; element specifies multiple media resources for &lt;audio&gt; and &lt;video&gt; elements. Browsers will use the first supported format.</p>
+    
+    <h3>Source Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>src</td>
+                <td>URL of the media file</td>
+                <td>src="video.mp4"</td>
+            </tr>
+            <tr>
+                <td>type</td>
+                <td>MIME type of the media</td>
+                <td>type="video/mp4"</td>
+            </tr>
+            <tr>
+                <td>media</td>
+                <td>Media query for responsive media</td>
+                <td>media="(min-width: 800px)"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Responsive Video Sources</h3>
+    
+    <video controls>
+        <source src="high-quality.mp4" type="video/mp4" media="(min-width: 800px)">
+        <source src="medium-quality.mp4" type="video/mp4" media="(min-width: 400px)">
+        <source src="low-quality.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+    <pre>
+&lt;video controls&gt;
+    &lt;source src="high-quality.mp4" type="video/mp4" media="(min-width: 800px)"&gt;
+    &lt;source src="medium-quality.mp4" type="video/mp4" media="(min-width: 400px)"&gt;
+    &lt;source src="low-quality.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+    </pre>
+    
+    <h2>Track Element (Subtitles and Captions)</h2>
+    
+    <p>The &lt;track&gt; element provides text tracks for video elements (subtitles, captions, descriptions).</p>
+    
+    <video width="400" height="225" controls>
+        <source src="movie.mp4" type="video/mp4">
+        <track kind="subtitles" src="subtitles-en.vtt" srclang="en" label="English" default>
+        <track kind="subtitles" src="subtitles-es.vtt" srclang="es" label="Spanish">
+        <track kind="captions" src="captions-en.vtt" srclang="en" label="English Captions">
+    </video>
+    
+    <pre>
+&lt;video controls&gt;
+    &lt;source src="movie.mp4" type="video/mp4"&gt;
+    &lt;track kind="subtitles" src="subtitles-en.vtt" srclang="en" label="English" default&gt;
+    &lt;track kind="subtitles" src="subtitles-es.vtt" srclang="es" label="Spanish"&gt;
+    &lt;track kind="captions" src="captions-en.vtt" srclang="en" label="English Captions"&gt;
+&lt;/video&gt;
+    </pre>
+    
+    <h3>Track Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Values</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>kind</td>
+                <td>Type of text track</td>
+                <td>subtitles, captions, descriptions, chapters, metadata</td>
+            </tr>
+            <tr>
+                <td>src</td>
+                <td>URL of the track file</td>
+                <td>File path (usually .vtt format)</td>
+            </tr>
+            <tr>
+                <td>srclang</td>
+                <td>Language of the track</td>
+                <td>Language code (en, es, fr, etc.)</td>
+            </tr>
+            <tr>
+                <td>label</td>
+                <td>User-readable title</td>
+                <td>Display name for the track</td>
+            </tr>
+            <tr>
+                <td>default</td>
+                <td>Default track to enable</td>
+                <td>Boolean attribute</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Embed Element</h2>
+    
+    <p>The &lt;embed&gt; element embeds external content like plugins, applications, or media files.</p>
+    
+    <embed src="document.pdf" type="application/pdf" width="400" height="300">
+    
+    <pre>&lt;embed src="document.pdf" type="application/pdf" width="400" height="300"&gt;</pre>
+    
+    <h2>Object Element</h2>
+    
+    <p>The &lt;object&gt; element embeds external resources and can provide fallback content.</p>
+    
+    <object data="movie.mp4" type="video/mp4" width="400" height="300">
+        <p>Your browser doesn't support embedded videos. <a href="movie.mp4">Download the video</a>.</p>
+    </object>
+    
+    <pre>
+&lt;object data="movie.mp4" type="video/mp4" width="400" height="300"&gt;
+    &lt;p&gt;Fallback content for unsupported browsers.&lt;/p&gt;
+&lt;/object&gt;
+    </pre>
+    
+    <h2>Iframe Element</h2>
+    
+    <p>The &lt;iframe&gt; element embeds another HTML document within the current document.</p>
+    
+    <iframe src="https://www.example.com" width="400" height="300" title="Embedded webpage">
+        <p>Your browser does not support iframes.</p>
+    </iframe>
+    
+    <pre>
+&lt;iframe src="https://www.example.com" width="400" height="300" title="Embedded webpage"&gt;
+    &lt;p&gt;Your browser does not support iframes.&lt;/p&gt;
+&lt;/iframe&gt;
+    </pre>
+    
+    <h3>Iframe Security</h3>
+    
+    <p>Use the <code>sandbox</code> attribute for security:</p>
+    <pre>&lt;iframe src="untrusted.html" sandbox="allow-scripts allow-same-origin"&gt;&lt;/iframe&gt;</pre>
+    
+    <h2>Media Accessibility</h2>
+    
+    <ul>
+        <li><strong>Always provide alt text</strong> for images</li>
+        <li><strong>Use captions and subtitles</strong> for videos</li>
+        <li><strong>Provide transcripts</strong> for audio content</li>
+        <li><strong>Don't autoplay</strong> media with sound</li>
+        <li><strong>Use figure and figcaption</strong> for complex images</li>
+        <li><strong>Ensure controls are keyboard accessible</strong></li>
+    </ul>
+    
+    <h2>Media Best Practices</h2>
+    
+    <ol>
+        <li><strong>Optimize file sizes:</strong> Compress images and use appropriate formats</li>
+        <li><strong>Provide multiple formats:</strong> Ensure cross-browser compatibility</li>
+        <li><strong>Use responsive techniques:</strong> Scale media for different screen sizes</li>
+        <li><strong>Consider loading performance:</strong> Use lazy loading for images</li>
+        <li><strong>Test accessibility:</strong> Ensure media works with assistive technologies</li>
+        <li><strong>Provide fallbacks:</strong> Include alternative content for unsupported media</li>
+    </ol>
+    
+    <h2>Complete Media Example</h2>
+    
+    <article>
+        <h3>Product Showcase</h3>
+        
+        <figure>
+            <img src="https://via.placeholder.com/500x300/006699/ffffff?text=Product+Image" alt="Blue wireless headphones" width="500" height="300">
+            <figcaption>Our latest wireless headphones with active noise cancellation</figcaption>
+        </figure>
+        
+        <h4>Product Demo Video</h4>
+        <video width="500" height="280" controls poster="https://via.placeholder.com/500x280/660099/ffffff?text=Video+Thumbnail">
+            <source src="product-demo.mp4" type="video/mp4">
+            <source src="product-demo.webm" type="video/webm">
+            <track kind="subtitles" src="demo-subtitles.vtt" srclang="en" label="English" default>
+            <p>Watch our <a href="product-demo.mp4">product demonstration video</a>.</p>
+        </video>
+        
+        <h4>Audio Sample</h4>
+        <audio controls>
+            <source src="audio-quality-test.mp3" type="audio/mpeg">
+            <source src="audio-quality-test.ogg" type="audio/ogg">
+            <p>Listen to our <a href="audio-quality-test.mp3">audio quality sample</a>.</p>
+        </audio>
+    </article>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="tables.html">Tables</a> to understand how to structure and display tabular data.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="lists.html">← Previous: Lists</a> | <a href="tables.html">Next: Tables →</a></p>
+    
+</body>
+</html>

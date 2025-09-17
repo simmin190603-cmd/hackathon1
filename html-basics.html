@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Basics - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>HTML Basics</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="document-structure.html">Next: Document Structure →</a></p>
+    
+    <h2>What is HTML?</h2>
+    
+    <p><strong>HTML (HyperText Markup Language)</strong> is the standard markup language for creating web pages and web applications. It describes the structure and content of web pages using elements called tags.</p>
+    
+    <p>HTML is not a programming language - it's a markup language that tells the browser how to structure and display content. HTML works together with:</p>
+    <ul>
+        <li><strong>CSS (Cascading Style Sheets)</strong> - for styling and layout</li>
+        <li><strong>JavaScript</strong> - for interactivity and dynamic behavior</li>
+    </ul>
+    
+    <h2>HTML Document Structure</h2>
+    
+    <p>Every HTML document follows a basic structure. Here's the fundamental template:</p>
+    
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Main Heading&lt;/h1&gt;
+    &lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    
+    <h2>DOCTYPE Declaration</h2>
+    
+    <p>The DOCTYPE declaration tells the browser which version of HTML is being used. It must be the very first line in an HTML document.</p>
+    
+    <h3>HTML5 DOCTYPE</h3>
+    <pre>&lt;!DOCTYPE html&gt;</pre>
+    
+    <p><strong>Key Points about DOCTYPE:</strong></p>
+    <ul>
+        <li>Must appear before the &lt;html&gt; tag</li>
+        <li>Not case-sensitive</li>
+        <li>Ensures the browser renders in standards mode</li>
+        <li>HTML5 DOCTYPE is simple compared to earlier versions</li>
+    </ul>
+    
+    <h3>Historical DOCTYPE Examples</h3>
+    
+    <p><strong>HTML 4.01 Strict:</strong></p>
+    <pre>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"&gt;</pre>
+    
+    <p><strong>XHTML 1.0 Strict:</strong></p>
+    <pre>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"&gt;</pre>
+    
+    <h2>HTML Elements and Tags</h2>
+    
+    <p>HTML elements are the building blocks of HTML pages. They are represented by tags.</p>
+    
+    <h3>Tag Syntax</h3>
+    
+    <p>Most HTML elements have opening and closing tags:</p>
+    <pre>&lt;tagname&gt;content&lt;/tagname&gt;</pre>
+    
+    <p><strong>Examples:</strong></p>
+    <pre>
+&lt;h1&gt;This is a heading&lt;/h1&gt;
+&lt;p&gt;This is a paragraph&lt;/p&gt;
+&lt;strong&gt;This is bold text&lt;/strong&gt;
+    </pre>
+    
+    <h3>Self-Closing Tags</h3>
+    
+    <p>Some elements don't have closing tags (also called void or empty elements):</p>
+    
+    <pre>
+&lt;br&gt;        &lt;!-- Line break --&gt;
+&lt;hr&gt;        &lt;!-- Horizontal rule --&gt;
+&lt;img&gt;       &lt;!-- Image --&gt;
+&lt;input&gt;     &lt;!-- Input field --&gt;
+&lt;meta&gt;      &lt;!-- Metadata --&gt;
+&lt;link&gt;      &lt;!-- External resource link --&gt;
+    </pre>
+    
+    <h3>Nested Elements</h3>
+    
+    <p>HTML elements can be nested inside other elements:</p>
+    
+    <pre>
+&lt;div&gt;
+    &lt;h2&gt;Section Title&lt;/h2&gt;
+    &lt;p&gt;This paragraph contains &lt;strong&gt;bold text&lt;/strong&gt; and &lt;em&gt;italic text&lt;/em&gt;.&lt;/p&gt;
+&lt;/div&gt;
+    </pre>
+    
+    <h2>HTML Attributes</h2>
+    
+    <p>Attributes provide additional information about HTML elements. They are always specified in the opening tag.</p>
+    
+    <h3>Attribute Syntax</h3>
+    <pre>&lt;tagname attribute="value"&gt;content&lt;/tagname&gt;</pre>
+    
+    <h3>Common Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>id</td>
+                <td>Unique identifier for an element</td>
+                <td>&lt;p id="intro"&gt;Text&lt;/p&gt;</td>
+            </tr>
+            <tr>
+                <td>class</td>
+                <td>CSS class name(s)</td>
+                <td>&lt;div class="container"&gt;&lt;/div&gt;</td>
+            </tr>
+            <tr>
+                <td>src</td>
+                <td>Source URL for images, scripts, etc.</td>
+                <td>&lt;img src="image.jpg"&gt;</td>
+            </tr>
+            <tr>
+                <td>href</td>
+                <td>Link destination</td>
+                <td>&lt;a href="page.html"&gt;Link&lt;/a&gt;</td>
+            </tr>
+            <tr>
+                <td>alt</td>
+                <td>Alternative text for images</td>
+                <td>&lt;img src="photo.jpg" alt="Description"&gt;</td>
+            </tr>
+            <tr>
+                <td>title</td>
+                <td>Tooltip text</td>
+                <td>&lt;p title="More info"&gt;Text&lt;/p&gt;</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Attribute Examples</h3>
+    
+    <p><strong>Image with multiple attributes:</strong></p>
+    <pre>&lt;img src="logo.png" alt="Company Logo" width="200" height="100" title="Our Company"&gt;</pre>
+    
+    <p><strong>Link with attributes:</strong></p>
+    <pre>&lt;a href="https://example.com" target="_blank" title="Visit Example.com"&gt;External Link&lt;/a&gt;</pre>
+    
+    <p><strong>Form input with attributes:</strong></p>
+    <pre>&lt;input type="text" id="username" name="username" placeholder="Enter username" required&gt;</pre>
+    
+    <h3>Boolean Attributes</h3>
+    
+    <p>Some attributes are boolean (true/false). Their presence means true:</p>
+    
+    <pre>
+&lt;input type="checkbox" checked&gt;    &lt;!-- Checkbox is checked --&gt;
+&lt;input type="text" disabled&gt;      &lt;!-- Input is disabled --&gt;
+&lt;input type="email" required&gt;     &lt;!-- Input is required --&gt;
+&lt;script defer&gt;&lt;/script&gt;            &lt;!-- Script execution is deferred --&gt;
+    </pre>
+    
+    <h2>HTML Comments</h2>
+    
+    <p>Comments are not displayed in the browser but help developers understand the code:</p>
+    
+    <pre>
+&lt;!-- This is a comment --&gt;
+&lt;!-- 
+This is a multi-line comment
+that can span several lines
+--&gt;
+    </pre>
+    
+    <h2>Case Sensitivity</h2>
+    
+    <p>HTML is not case-sensitive, but it's best practice to use lowercase:</p>
+    
+    <pre>
+&lt;!-- Good practice --&gt;
+&lt;p&gt;This is correct&lt;/p&gt;
+
+&lt;!-- Works but not recommended --&gt;
+&lt;P&gt;This works but avoid it&lt;/P&gt;
+&lt;p&gt;Mixed CASE is confusing&lt;/P&gt;
+    </pre>
+    
+    <h2>Whitespace and Formatting</h2>
+    
+    <p>HTML collapses whitespace (spaces, tabs, line breaks) into single spaces:</p>
+    
+    <pre>
+&lt;p&gt;This     text     has     extra     spaces&lt;/p&gt;
+&lt;!-- Displays as: "This text has extra spaces" --&gt;
+
+&lt;p&gt;This
+text
+spans
+multiple
+lines&lt;/p&gt;
+&lt;!-- Displays as: "This text spans multiple lines" --&gt;
+    </pre>
+    
+    <h2>Complete Example</h2>
+    
+    <p>Here's a complete HTML document demonstrating basic concepts:</p>
+    
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;meta name="description" content="A sample HTML page demonstrating basics"&gt;
+    &lt;title&gt;HTML Basics Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Header section --&gt;
+    &lt;h1 id="main-title" class="page-title"&gt;Welcome to HTML Basics&lt;/h1&gt;
+    
+    &lt;!-- Main content --&gt;
+    &lt;p&gt;This page demonstrates &lt;strong&gt;HTML fundamentals&lt;/strong&gt; including:&lt;/p&gt;
+    
+    &lt;ul&gt;
+        &lt;li&gt;Document structure&lt;/li&gt;
+        &lt;li&gt;Elements and tags&lt;/li&gt;
+        &lt;li&gt;Attributes&lt;/li&gt;
+    &lt;/ul&gt;
+    
+    &lt;p&gt;Learn more at &lt;a href="https://developer.mozilla.org" target="_blank"&gt;MDN Web Docs&lt;/a&gt;&lt;/p&gt;
+    
+    &lt;hr&gt;
+    
+    &lt;p&gt;&lt;small&gt;This is a basic HTML example.&lt;/small&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    
+    <h2>Best Practices</h2>
+    
+    <ol>
+        <li><strong>Always include DOCTYPE:</strong> Start every HTML document with &lt;!DOCTYPE html&gt;</li>
+        <li><strong>Use lowercase tags:</strong> Write all tag names in lowercase</li>
+        <li><strong>Close all tags:</strong> Always close tags that require closing</li>
+        <li><strong>Quote attributes:</strong> Always put attribute values in quotes</li>
+        <li><strong>Use semantic elements:</strong> Choose elements based on meaning, not appearance</li>
+        <li><strong>Validate your HTML:</strong> Use HTML validators to check for errors</li>
+        <li><strong>Indent nested elements:</strong> Make your code readable with proper indentation</li>
+        <li><strong>Add comments:</strong> Document your code for future reference</li>
+    </ol>
+    
+    <h2>Common Mistakes to Avoid</h2>
+    
+    <ul>
+        <li>Forgetting to close tags</li>
+        <li>Nesting tags incorrectly</li>
+        <li>Using deprecated elements</li>
+        <li>Missing alt attributes on images</li>
+        <li>Not using semantic elements appropriately</li>
+    </ul>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="document-structure.html">Document Structure</a> to understand how HTML documents are organized.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="document-structure.html">Next: Document Structure →</a></p>
+    
+</body>
+</html>

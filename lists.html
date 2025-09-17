@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>HTML Lists</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="links-navigation.html">← Previous: Links and Navigation</a> | <a href="images-media.html">Next: Images and Media →</a></p>
+    
+    <h2>Introduction to HTML Lists</h2>
+    
+    <p>HTML provides several types of lists to organize and structure content. Lists are essential for presenting information in a clear, organized manner.</p>
+    
+    <h2>Unordered Lists (&lt;ul&gt;)</h2>
+    
+    <p>Unordered lists display items with bullet points. Use them when the order of items doesn't matter.</p>
+    
+    <h3>Basic Unordered List</h3>
+    
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ul>
+    
+    <pre>
+&lt;ul&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+    &lt;li&gt;Python&lt;/li&gt;
+&lt;/ul&gt;
+    </pre>
+    
+    <h3>Unordered List with Links</h3>
+    
+    <ul>
+        <li><a href="html-basics.html">HTML Basics</a></li>
+        <li><a href="text-elements.html">Text Elements</a></li>
+        <li><a href="links-navigation.html">Links and Navigation</a></li>
+        <li><a href="forms.html">Forms</a></li>
+    </ul>
+    
+    <pre>
+&lt;ul&gt;
+    &lt;li&gt;&lt;a href="html-basics.html"&gt;HTML Basics&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="text-elements.html"&gt;Text Elements&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="links-navigation.html"&gt;Links and Navigation&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="forms.html"&gt;Forms&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+    </pre>
+    
+    <h2>Ordered Lists (&lt;ol&gt;)</h2>
+    
+    <p>Ordered lists display items with numbers or letters. Use them when the order or sequence matters.</p>
+    
+    <h3>Basic Ordered List</h3>
+    
+    <ol>
+        <li>Learn HTML basics</li>
+        <li>Understand CSS styling</li>
+        <li>Practice JavaScript</li>
+        <li>Build projects</li>
+    </ol>
+    
+    <pre>
+&lt;ol&gt;
+    &lt;li&gt;Learn HTML basics&lt;/li&gt;
+    &lt;li&gt;Understand CSS styling&lt;/li&gt;
+    &lt;li&gt;Practice JavaScript&lt;/li&gt;
+    &lt;li&gt;Build projects&lt;/li&gt;
+&lt;/ol&gt;
+    </pre>
+    
+    <h3>Ordered List Types</h3>
+    
+    <p>You can change the numbering style using the <code>type</code> attribute:</p>
+    
+    <h4>Numbers (default)</h4>
+    <ol type="1">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    
+    <h4>Letters (uppercase)</h4>
+    <ol type="A">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    
+    <h4>Letters (lowercase)</h4>
+    <ol type="a">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    
+    <h4>Roman Numerals (uppercase)</h4>
+    <ol type="I">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    
+    <h4>Roman Numerals (lowercase)</h4>
+    <ol type="i">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    
+    <pre>
+&lt;ol type="1"&gt;  &lt;!-- Numbers (default) --&gt;
+&lt;ol type="A"&gt;  &lt;!-- Uppercase letters --&gt;
+&lt;ol type="a"&gt;  &lt;!-- Lowercase letters --&gt;
+&lt;ol type="I"&gt;  &lt;!-- Uppercase Roman numerals --&gt;
+&lt;ol type="i"&gt;  &lt;!-- Lowercase Roman numerals --&gt;
+    </pre>
+    
+    <h3>Starting Number</h3>
+    
+    <p>Use the <code>start</code> attribute to begin numbering from a specific value:</p>
+    
+    <ol start="5">
+        <li>Fifth item</li>
+        <li>Sixth item</li>
+        <li>Seventh item</li>
+    </ol>
+    
+    <pre>
+&lt;ol start="5"&gt;
+    &lt;li&gt;Fifth item&lt;/li&gt;
+    &lt;li&gt;Sixth item&lt;/li&gt;
+    &lt;li&gt;Seventh item&lt;/li&gt;
+&lt;/ol&gt;
+    </pre>
+    
+    <h3>Reversed Order</h3>
+    
+    <p>Use the <code>reversed</code> attribute to count down:</p>
+    
+    <ol reversed>
+        <li>Third item</li>
+        <li>Second item</li>
+        <li>First item</li>
+    </ol>
+    
+    <pre>
+&lt;ol reversed&gt;
+    &lt;li&gt;Third item&lt;/li&gt;
+    &lt;li&gt;Second item&lt;/li&gt;
+    &lt;li&gt;First item&lt;/li&gt;
+&lt;/ol&gt;
+    </pre>
+    
+    <h2>Description Lists (&lt;dl&gt;)</h2>
+    
+    <p>Description lists are used to display name-value pairs, such as terms and definitions.</p>
+    
+    <h3>Basic Description List</h3>
+    
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language - the standard markup language for web pages</dd>
+        
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets - used for styling HTML elements</dd>
+        
+        <dt>JavaScript</dt>
+        <dd>A programming language that adds interactivity to web pages</dd>
+    </dl>
+    
+    <pre>
+&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;HyperText Markup Language - the standard markup language for web pages&lt;/dd&gt;
+    
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Cascading Style Sheets - used for styling HTML elements&lt;/dd&gt;
+    
+    &lt;dt&gt;JavaScript&lt;/dt&gt;
+    &lt;dd&gt;A programming language that adds interactivity to web pages&lt;/dd&gt;
+&lt;/dl&gt;
+    </pre>
+    
+    <h3>Description List Elements</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Element</th>
+                <th>Description</th>
+                <th>Purpose</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>&lt;dl&gt;</td>
+                <td>Description List</td>
+                <td>Container for the entire list</td>
+            </tr>
+            <tr>
+                <td>&lt;dt&gt;</td>
+                <td>Description Term</td>
+                <td>The term being defined</td>
+            </tr>
+            <tr>
+                <td>&lt;dd&gt;</td>
+                <td>Description Details</td>
+                <td>The definition or description</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3>Multiple Definitions</h3>
+    
+    <p>A term can have multiple definitions:</p>
+    
+    <dl>
+        <dt>Bank</dt>
+        <dd>A financial institution</dd>
+        <dd>The side of a river</dd>
+        <dd>To tilt or lean</dd>
+        
+        <dt>Java</dt>
+        <dd>A programming language</dd>
+        <dd>An island in Indonesia</dd>
+        <dd>A type of coffee</dd>
+    </dl>
+    
+    <h2>Nested Lists</h2>
+    
+    <p>Lists can be nested inside other lists to create hierarchical structures.</p>
+    
+    <h3>Nested Unordered Lists</h3>
+    
+    <ul>
+        <li>Frontend Technologies
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript
+                    <ul>
+                        <li>Vanilla JavaScript</li>
+                        <li>React</li>
+                        <li>Vue.js</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>Backend Technologies
+            <ul>
+                <li>Node.js</li>
+                <li>Python</li>
+                <li>Java</li>
+            </ul>
+        </li>
+    </ul>
+    
+    <pre>
+&lt;ul&gt;
+    &lt;li&gt;Frontend Technologies
+        &lt;ul&gt;
+            &lt;li&gt;HTML&lt;/li&gt;
+            &lt;li&gt;CSS&lt;/li&gt;
+            &lt;li&gt;JavaScript
+                &lt;ul&gt;
+                    &lt;li&gt;Vanilla JavaScript&lt;/li&gt;
+                    &lt;li&gt;React&lt;/li&gt;
+                    &lt;li&gt;Vue.js&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Backend Technologies
+        &lt;ul&gt;
+            &lt;li&gt;Node.js&lt;/li&gt;
+            &lt;li&gt;Python&lt;/li&gt;
+            &lt;li&gt;Java&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+&lt;/ul&gt;
+    </pre>
+    
+    <h3>Nested Ordered Lists</h3>
+    
+    <ol>
+        <li>Planning Phase
+            <ol type="a">
+                <li>Define requirements</li>
+                <li>Create wireframes</li>
+                <li>Design mockups</li>
+            </ol>
+        </li>
+        <li>Development Phase
+            <ol type="a">
+                <li>Set up development environment</li>
+                <li>Code the application
+                    <ol type="i">
+                        <li>Frontend development</li>
+                        <li>Backend development</li>
+                        <li>Database setup</li>
+                    </ol>
+                </li>
+                <li>Testing</li>
+            </ol>
+        </li>
+        <li>Deployment Phase
+            <ol type="a">
+                <li>Deploy to staging</li>
+                <li>User acceptance testing</li>
+                <li>Deploy to production</li>
+            </ol>
+        </li>
+    </ol>
+    
+    <h3>Mixed Nested Lists</h3>
+    
+    <p>You can mix different list types:</p>
+    
+    <ol>
+        <li>Web Development Skills
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </li>
+        <li>Tools and Software
+            <ul>
+                <li>Code Editors
+                    <ol>
+                        <li>Visual Studio Code</li>
+                        <li>Sublime Text</li>
+                        <li>Atom</li>
+                    </ol>
+                </li>
+                <li>Version Control
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>GitLab</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ol>
+    
+    <h2>List Item Attributes</h2>
+    
+    <h3>Value Attribute in Ordered Lists</h3>
+    
+    <p>You can set a specific value for individual list items:</p>
+    
+    <ol>
+        <li>First item</li>
+        <li>Second item</li>
+        <li value="10">Tenth item</li>
+        <li>Eleventh item</li>
+        <li>Twelfth item</li>
+    </ol>
+    
+    <pre>
+&lt;ol&gt;
+    &lt;li&gt;First item&lt;/li&gt;
+    &lt;li&gt;Second item&lt;/li&gt;
+    &lt;li value="10"&gt;Tenth item&lt;/li&gt;
+    &lt;li&gt;Eleventh item&lt;/li&gt;
+&lt;/ol&gt;
+    </pre>
+    
+    <h2>Navigation with Lists</h2>
+    
+    <p>Lists are commonly used for navigation menus:</p>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="html-basics.html">HTML Basics</a></li>
+            <li><a href="text-elements.html">Text Elements</a></li>
+            <li><a href="links-navigation.html">Links & Navigation</a></li>
+            <li><a href="lists.html">Lists</a></li>
+        </ul>
+    </nav>
+    
+    <pre>
+&lt;nav&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="about.html"&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="services.html"&gt;Services&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;
+    </pre>
+    
+    <h2>Practical List Examples</h2>
+    
+    <h3>Recipe Instructions</h3>
+    
+    <h4>Ingredients (Unordered)</h4>
+    <ul>
+        <li>2 cups flour</li>
+        <li>1 cup sugar</li>
+        <li>1/2 cup butter</li>
+        <li>2 eggs</li>
+        <li>1 tsp vanilla extract</li>
+    </ul>
+    
+    <h4>Instructions (Ordered)</h4>
+    <ol>
+        <li>Preheat oven to 350°F (175°C)</li>
+        <li>Mix dry ingredients in a large bowl</li>
+        <li>Cream butter and sugar in separate bowl</li>
+        <li>Add eggs and vanilla to butter mixture</li>
+        <li>Combine wet and dry ingredients</li>
+        <li>Bake for 25-30 minutes</li>
+    </ol>
+    
+    <h3>FAQ Section</h3>
+    
+    <dl>
+        <dt>What is HTML?</dt>
+        <dd>HTML stands for HyperText Markup Language. It's the standard language for creating web pages.</dd>
+        
+        <dt>Do I need to know programming to learn HTML?</dt>
+        <dd>No, HTML is a markup language, not a programming language. It's designed to be beginner-friendly.</dd>
+        
+        <dt>What tools do I need to write HTML?</dt>
+        <dd>You only need a text editor and a web browser to start writing HTML.</dd>
+    </dl>
+    
+    <h2>List Accessibility</h2>
+    
+    <ul>
+        <li>Screen readers announce list types and item counts</li>
+        <li>Use semantic list elements instead of styling paragraphs</li>
+        <li>Keep list items concise and clear</li>
+        <li>Use proper nesting for hierarchical content</li>
+        <li>Consider using ARIA labels for complex lists</li>
+    </ul>
+    
+    <h2>List Best Practices</h2>
+    
+    <ol>
+        <li><strong>Choose the right list type:</strong>
+            <ul>
+                <li>Unordered lists for items without sequence</li>
+                <li>Ordered lists for steps or rankings</li>
+                <li>Description lists for term-definition pairs</li>
+            </ul>
+        </li>
+        <li><strong>Keep items parallel:</strong> Use consistent grammar and structure</li>
+        <li><strong>Don't over-nest:</strong> Avoid more than 3-4 levels deep</li>
+        <li><strong>Use lists for navigation:</strong> They provide semantic structure</li>
+        <li><strong>Consider mobile users:</strong> Keep lists scannable on small screens</li>
+    </ol>
+    
+    <h2>Common List Patterns</h2>
+    
+    <h3>Table of Contents</h3>
+    <ol>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#basics">HTML Basics</a>
+            <ol type="a">
+                <li><a href="#elements">Elements and Tags</a></li>
+                <li><a href="#attributes">Attributes</a></li>
+            </ol>
+        </li>
+        <li><a href="#advanced">Advanced Topics</a></li>
+    </ol>
+    
+    <h3>Feature List</h3>
+    <ul>
+        <li>✓ Responsive design</li>
+        <li>✓ Cross-browser compatibility</li>
+        <li>✓ SEO optimized</li>
+        <li>✓ Fast loading times</li>
+    </ul>
+    
+    <h3>Step-by-step Guide</h3>
+    <ol>
+        <li><strong>Setup:</strong> Install required tools</li>
+        <li><strong>Planning:</strong> Define project requirements</li>
+        <li><strong>Design:</strong> Create wireframes and mockups</li>
+        <li><strong>Development:</strong> Write code and test</li>
+        <li><strong>Deployment:</strong> Launch the website</li>
+    </ol>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="images-media.html">Images and Media</a> to understand how to embed visual and multimedia content.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="links-navigation.html">← Previous: Links and Navigation</a> | <a href="images-media.html">Next: Images and Media →</a></p>
+    
+</body>
+</html>

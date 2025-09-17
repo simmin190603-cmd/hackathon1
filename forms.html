@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms - HTML Learning Resource</title>
+</head>
+<body>
+    <h1>HTML Forms</h1>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="tables.html">← Previous: Tables</a> | <a href="semantic-html.html">Next: Semantic HTML →</a></p>
+    
+    <h2>Introduction to HTML Forms</h2>
+    
+    <p>HTML forms are used to collect user input and send it to a server for processing. Forms are essential for user interaction, including login pages, contact forms, surveys, and e-commerce checkout processes.</p>
+    
+    <h2>The &lt;form&gt; Element</h2>
+    
+    <p>The &lt;form&gt; element is the container for all form controls. It defines how and where to send the form data.</p>
+    
+    <h3>Basic Form Structure</h3>
+    <pre>
+&lt;form action="/submit" method="post"&gt;
+    &lt;!-- Form controls go here --&gt;
+&lt;/form&gt;
+    </pre>
+    
+    <h3>Form Attributes</h3>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>action</td>
+                <td>URL where form data is sent</td>
+                <td>action="/submit"</td>
+            </tr>
+            <tr>
+                <td>method</td>
+                <td>HTTP method (GET or POST)</td>
+                <td>method="post"</td>
+            </tr>
+            <tr>
+                <td>enctype</td>
+                <td>Encoding type for form data</td>
+                <td>enctype="multipart/form-data"</td>
+            </tr>
+            <tr>
+                <td>target</td>
+                <td>Where to display response</td>
+                <td>target="_blank"</td>
+            </tr>
+            <tr>
+                <td>novalidate</td>
+                <td>Disable HTML5 validation</td>
+                <td>novalidate</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Input Types</h2>
+    
+    <p>The &lt;input&gt; element is the most versatile form control, supporting many different types:</p>
+    
+    <h3>Text Input Types</h3>
+    
+    <h4>Text</h4>
+    <p>Basic single-line text input:</p>
+    <form>
+        <label for="text-example">Name:</label>
+        <input type="text" id="text-example" name="name" placeholder="Enter your name">
+    </form>
+    <pre>&lt;input type="text" name="name" placeholder="Enter your name"&gt;</pre>
+    
+    <h4>Password</h4>
+    <p>Masked text input for passwords:</p>
+    <form>
+        <label for="password-example">Password:</label>
+        <input type="password" id="password-example" name="password">
+    </form>
+    <pre>&lt;input type="password" name="password"&gt;</pre>
+    
+    <h4>Email</h4>
+    <p>Email address input with validation:</p>
+    <form>
+        <label for="email-example">Email:</label>
+        <input type="email" id="email-example" name="email" placeholder="user@example.com">
+    </form>
+    <pre>&lt;input type="email" name="email"&gt;</pre>
+    
+    <h4>URL</h4>
+    <p>Website URL input:</p>
+    <form>
+        <label for="url-example">Website:</label>
+        <input type="url" id="url-example" name="website" placeholder="https://example.com">
+    </form>
+    <pre>&lt;input type="url" name="website"&gt;</pre>
+    
+    <h4>Tel</h4>
+    <p>Telephone number input:</p>
+    <form>
+        <label for="tel-example">Phone:</label>
+        <input type="tel" id="tel-example" name="phone" placeholder="(555) 123-4567">
+    </form>
+    <pre>&lt;input type="tel" name="phone"&gt;</pre>
+    
+    <h4>Search</h4>
+    <p>Search query input:</p>
+    <form>
+        <label for="search-example">Search:</label>
+        <input type="search" id="search-example" name="query" placeholder="Search...">
+    </form>
+    <pre>&lt;input type="search" name="query"&gt;</pre>
+    
+    <h3>Numeric Input Types</h3>
+    
+    <h4>Number</h4>
+    <p>Numeric input with optional min/max/step:</p>
+    <form>
+        <label for="number-example">Age:</label>
+        <input type="number" id="number-example" name="age" min="1" max="120" step="1">
+    </form>
+    <pre>&lt;input type="number" name="age" min="1" max="120" step="1"&gt;</pre>
+    
+    <h4>Range</h4>
+    <p>Slider input for selecting from a range:</p>
+    <form>
+        <label for="range-example">Volume:</label>
+        <input type="range" id="range-example" name="volume" min="0" max="100" value="50">
+    </form>
+    <pre>&lt;input type="range" name="volume" min="0" max="100" value="50"&gt;</pre>
+    
+    <h3>Date and Time Input Types</h3>
+    
+    <h4>Date</h4>
+    <p>Date picker:</p>
+    <form>
+        <label for="date-example">Birth Date:</label>
+        <input type="date" id="date-example" name="birthdate">
+    </form>
+    <pre>&lt;input type="date" name="birthdate"&gt;</pre>
+    
+    <h4>Time</h4>
+    <p>Time picker:</p>
+    <form>
+        <label for="time-example">Meeting Time:</label>
+        <input type="time" id="time-example" name="meeting-time">
+    </form>
+    <pre>&lt;input type="time" name="meeting-time"&gt;</pre>
+    
+    <h4>Datetime-local</h4>
+    <p>Date and time picker (no timezone):</p>
+    <form>
+        <label for="datetime-example">Appointment:</label>
+        <input type="datetime-local" id="datetime-example" name="appointment">
+    </form>
+    <pre>&lt;input type="datetime-local" name="appointment"&gt;</pre>
+    
+    <h4>Month</h4>
+    <p>Month and year picker:</p>
+    <form>
+        <label for="month-example">Start Month:</label>
+        <input type="month" id="month-example" name="start-month">
+    </form>
+    <pre>&lt;input type="month" name="start-month"&gt;</pre>
+    
+    <h4>Week</h4>
+    <p>Week picker:</p>
+    <form>
+        <label for="week-example">Week:</label>
+        <input type="week" id="week-example" name="week">
+    </form>
+    <pre>&lt;input type="week" name="week"&gt;</pre>
+    
+    <h3>Selection Input Types</h3>
+    
+    <h4>Checkbox</h4>
+    <p>Multiple selection checkboxes:</p>
+    <form>
+        <input type="checkbox" id="hobby1" name="hobbies" value="reading">
+        <label for="hobby1">Reading</label><br>
+        <input type="checkbox" id="hobby2" name="hobbies" value="music">
+        <label for="hobby2">Music</label><br>
+        <input type="checkbox" id="hobby3" name="hobbies" value="sports">
+        <label for="hobby3">Sports</label>
+    </form>
+    <pre>
+&lt;input type="checkbox" id="hobby1" name="hobbies" value="reading"&gt;
+&lt;label for="hobby1"&gt;Reading&lt;/label&gt;
+    </pre>
+    
+    <h4>Radio</h4>
+    <p>Single selection radio buttons:</p>
+    <form>
+        <input type="radio" id="size-s" name="size" value="small">
+        <label for="size-s">Small</label><br>
+        <input type="radio" id="size-m" name="size" value="medium">
+        <label for="size-m">Medium</label><br>
+        <input type="radio" id="size-l" name="size" value="large">
+        <label for="size-l">Large</label>
+    </form>
+    <pre>
+&lt;input type="radio" id="size-s" name="size" value="small"&gt;
+&lt;label for="size-s"&gt;Small&lt;/label&gt;
+    </pre>
+    
+    <h3>Other Input Types</h3>
+    
+    <h4>File</h4>
+    <p>File upload input:</p>
+    <form>
+        <label for="file-example">Upload Resume:</label>
+        <input type="file" id="file-example" name="resume" accept=".pdf,.doc,.docx">
+    </form>
+    <pre>&lt;input type="file" name="resume" accept=".pdf,.doc,.docx"&gt;</pre>
+    
+    <h4>Color</h4>
+    <p>Color picker:</p>
+    <form>
+        <label for="color-example">Favorite Color:</label>
+        <input type="color" id="color-example" name="color" value="#ff0000">
+    </form>
+    <pre>&lt;input type="color" name="color" value="#ff0000"&gt;</pre>
+    
+    <h4>Hidden</h4>
+    <p>Hidden input (not visible to user):</p>
+    <pre>&lt;input type="hidden" name="user-id" value="12345"&gt;</pre>
+    
+    <h2>Other Form Controls</h2>
+    
+    <h3>Textarea</h3>
+    <p>Multi-line text input:</p>
+    <form>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here..."></textarea>
+    </form>
+    <pre>
+&lt;textarea name="message" rows="4" cols="50"&gt;
+Default text here
+&lt;/textarea&gt;
+    </pre>
+    
+    <h3>Select Dropdown</h3>
+    <p>Dropdown list for single selection:</p>
+    <form>
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="">Choose a country</option>
+            <option value="us">United States</option>
+            <option value="ca">Canada</option>
+            <option value="uk">United Kingdom</option>
+            <option value="au">Australia</option>
+        </select>
+    </form>
+    <pre>
+&lt;select name="country"&gt;
+    &lt;option value=""&gt;Choose a country&lt;/option&gt;
+    &lt;option value="us"&gt;United States&lt;/option&gt;
+    &lt;option value="ca"&gt;Canada&lt;/option&gt;
+&lt;/select&gt;
+    </pre>
+    
+    <h3>Multi-select</h3>
+    <p>Multi-selection dropdown:</p>
+    <form>
+        <label for="skills">Skills (hold Ctrl to select multiple):</label>
+        <select id="skills" name="skills" multiple size="4">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="python">Python</option>
+        </select>
+    </form>
+    <pre>
+&lt;select name="skills" multiple&gt;
+    &lt;option value="html"&gt;HTML&lt;/option&gt;
+    &lt;option value="css"&gt;CSS&lt;/option&gt;
+&lt;/select&gt;
+    </pre>
+    
+    <h3>Option Groups</h3>
+    <p>Grouping options in select elements:</p>
+    <form>
+        <label for="food">Favorite Food:</label>
+        <select id="food" name="food">
+            <optgroup label="Fruits">
+                <option value="apple">Apple</option>
+                <option value="banana">Banana</option>
+                <option value="orange">Orange</option>
+            </optgroup>
+            <optgroup label="Vegetables">
+                <option value="carrot">Carrot</option>
+                <option value="broccoli">Broccoli</option>
+                <option value="spinach">Spinach</option>
+            </optgroup>
+        </select>
+    </form>
+    
+    <h3>Buttons</h3>
+    
+    <h4>Submit Button</h4>
+    <form>
+        <input type="submit" value="Submit Form">
+    </form>
+    <pre>&lt;input type="submit" value="Submit Form"&gt;</pre>
+    
+    <h4>Reset Button</h4>
+    <form>
+        <input type="reset" value="Reset Form">
+    </form>
+    <pre>&lt;input type="reset" value="Reset Form"&gt;</pre>
+    
+    <h4>Button Element</h4>
+    <form>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button">Custom Action</button>
+    </form>
+    <pre>
+&lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;button type="reset"&gt;Reset&lt;/button&gt;
+&lt;button type="button"&gt;Custom Action&lt;/button&gt;
+    </pre>
+    
+    <h2>Form Labels</h2>
+    
+    <p>Labels are crucial for accessibility and usability. They can be associated with form controls in two ways:</p>
+    
+    <h3>Using the 'for' attribute:</h3>
+    <pre>
+&lt;label for="username"&gt;Username:&lt;/label&gt;
+&lt;input type="text" id="username" name="username"&gt;
+    </pre>
+    
+    <h3>Wrapping the input:</h3>
+    <pre>
+&lt;label&gt;
+    Username:
+    &lt;input type="text" name="username"&gt;
+&lt;/label&gt;
+    </pre>
+    
+    <h2>Form Grouping</h2>
+    
+    <h3>Fieldset and Legend</h3>
+    <p>Group related form controls together:</p>
+    
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="firstname"><br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lastname"><br><br>
+            <label for="email-field">Email:</label>
+            <input type="email" id="email-field" name="email">
+        </fieldset>
+    </form>
+    
+    <pre>
+&lt;fieldset&gt;
+    &lt;legend&gt;Personal Information&lt;/legend&gt;
+    &lt;label for="fname"&gt;First Name:&lt;/label&gt;
+    &lt;input type="text" id="fname" name="firstname"&gt;
+&lt;/fieldset&gt;
+    </pre>
+    
+    <h2>Input Attributes</h2>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>placeholder</td>
+                <td>Hint text displayed in empty input</td>
+                <td>placeholder="Enter email"</td>
+            </tr>
+            <tr>
+                <td>required</td>
+                <td>Makes the field mandatory</td>
+                <td>required</td>
+            </tr>
+            <tr>
+                <td>disabled</td>
+                <td>Disables the input</td>
+                <td>disabled</td>
+            </tr>
+            <tr>
+                <td>readonly</td>
+                <td>Makes input read-only</td>
+                <td>readonly</td>
+            </tr>
+            <tr>
+                <td>maxlength</td>
+                <td>Maximum number of characters</td>
+                <td>maxlength="100"</td>
+            </tr>
+            <tr>
+                <td>minlength</td>
+                <td>Minimum number of characters</td>
+                <td>minlength="8"</td>
+            </tr>
+            <tr>
+                <td>pattern</td>
+                <td>Regular expression for validation</td>
+                <td>pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"</td>
+            </tr>
+            <tr>
+                <td>autocomplete</td>
+                <td>Controls browser autocomplete</td>
+                <td>autocomplete="off"</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Complete Form Example</h2>
+    
+    <form action="/submit-contact" method="post">
+        <fieldset>
+            <legend>Contact Information</legend>
+            
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="fullname" required><br><br>
+            
+            <label for="email-address">Email:</label>
+            <input type="email" id="email-address" name="email" required><br><br>
+            
+            <label for="phone-number">Phone:</label>
+            <input type="tel" id="phone-number" name="phone"><br><br>
+            
+            <label for="birth-date">Birth Date:</label>
+            <input type="date" id="birth-date" name="birthdate"><br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Preferences</legend>
+            
+            <label for="country-select">Country:</label>
+            <select id="country-select" name="country">
+                <option value="">Select a country</option>
+                <option value="us">United States</option>
+                <option value="ca">Canada</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            
+            <label>Contact Method:</label><br>
+            <input type="radio" id="contact-email" name="contact-method" value="email">
+            <label for="contact-email">Email</label><br>
+            <input type="radio" id="contact-phone" name="contact-method" value="phone">
+            <label for="contact-phone">Phone</label><br><br>
+            
+            <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+            <label for="newsletter">Subscribe to newsletter</label><br><br>
+        </fieldset>
+        
+        <label for="message-text">Message:</label><br>
+        <textarea id="message-text" name="message" rows="5" cols="50" placeholder="Enter your message..."></textarea><br><br>
+        
+        <button type="submit">Send Message</button>
+        <button type="reset">Clear Form</button>
+    </form>
+    
+    <h2>HTML5 Form Validation</h2>
+    
+    <p>HTML5 provides built-in form validation:</p>
+    
+    <form>
+        <label for="required-field">Required Field:</label>
+        <input type="text" id="required-field" name="required" required><br><br>
+        
+        <label for="pattern-field">Phone (123-456-7890):</label>
+        <input type="text" id="pattern-field" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 123-456-7890"><br><br>
+        
+        <label for="minmax-field">Age (18-65):</label>
+        <input type="number" id="minmax-field" name="age" min="18" max="65"><br><br>
+        
+        <button type="submit">Submit</button>
+    </form>
+    
+    <h2>Form Accessibility</h2>
+    
+    <ul>
+        <li>Always use labels with form controls</li>
+        <li>Use fieldset and legend for grouping</li>
+        <li>Provide clear instructions and error messages</li>
+        <li>Use appropriate input types for better mobile experience</li>
+        <li>Make forms keyboard navigable</li>
+        <li>Use ARIA attributes when needed</li>
+    </ul>
+    
+    <hr>
+    
+    <p><strong>Next:</strong> Learn about <a href="semantic-html.html">Semantic HTML</a> to understand how to structure content meaningfully.</p>
+    
+    <p><a href="index.html">← Back to Index</a> | <a href="tables.html">← Previous: Tables</a> | <a href="semantic-html.html">Next: Semantic HTML →</a></p>
+    
+</body>
+</html>
